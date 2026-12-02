@@ -131,6 +131,8 @@ OMNI stands on the shoulders of open-source engineering workflows and agent skil
 | [alexgreensh/anidoodle](https://github.com/alexgreensh/anidoodle) | alexgreensh | Interactive vector animation authoring | 1 |
 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | HKUDS | Automated CLI-wrapper generation for applications | 1 |
 | [edsmashd/sandbagging-audit-skill](https://github.com/edsmashd/sandbagging-audit-skill) | Edward Ashdown (@Ashyedra) | Sandbagging & hidden-downgrade codebase audit (`SA01`–`SA20`) + stdlib scanners | 1 |
+| [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | Dead Internet Studios | End-to-end prototyping, multi-model judge, grind/bakeoff workflows & `unslop-text` | 15 |
+| [juliusbrussee/caveman](https://github.com/juliusbrussee/caveman) | Julius Brussee | Token-compressed caveman/ultracave/megacave voice, `cavecrew`, `caveman-compress` & lean workflows | 22 |
 | Android CLI Plugin | Android Developer Tools Team | Android CLI, Compose Preview, Device Hub integrations | 3 |
 
 ---

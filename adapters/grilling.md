@@ -1,8 +1,8 @@
 # OMNI Capability Adapter: grilling
-> Origin: core_skills (~\.gemini\config\skills\grilling\SKILL.md)
-> Ingested: 2026-11-10 09:34:13
-> Classification: DISTINCT_CAPABILITY (Related: domain-modeling, Sim: 5%)
-> Categories: Frontend & Human Design, Reverse Engineering & Inspection, Web Intelligence & Media
+> Ingested from: https://github.com/mattpocock/skills
+> Timestamp: 2026-12-01 09:00:56
+> Classification: EXACT_REVISION (Similarity: 100% with grilling)
+> Categories: Frontend & Human Design
 
 Interview the user relentlessly until you reach a shared understanding. Map this as a **design tree**: every decision branches into the decisions that hang off it.
 
@@ -22,8 +22,10 @@ Format a round like so:
 ➡️ <your recommended answer>
 ```
 
+Word each question so "yes" accepts your recommended answer.
+
 Each round the user answers reshapes the tree: settled decisions push the frontier outward and unblock questions that depended on them. Recompute the frontier and ask the next round. A question whose answer depends on another question still open in this round belongs to a _later_ round, not this one.
 
-Finding _facts_ is your job, never the user's. When a frontier question needs a fact from the environment (filesystem, tools, etc.), dispatch a sub-agent to find it; don't ask the user for anything you could look up yourself. Don't block on it: a running exploration is an unsettled prerequisite, so only the questions downstream of it wait for the sub-agent to report; ask the rest of the frontier now. The _decisions_ are the user's: put each to them and wait.
+Finding _facts_ is your job, never the user's. When a frontier question needs a fact from the environment (filesystem, tools, etc.), dispatch a sub-agent with a fresh context window to find it; don't ask the user for anything you could look up yourself. Don't block on it: a running exploration is an unsettled prerequisite, so only the questions downstream of it wait for the sub-agent to report; ask the rest of the frontier now. The _decisions_ are the user's: put each to them and wait.
 
 The session is done when the frontier is empty: every branch of the design tree visited, nothing left silently assumed. Do not act on it until the user confirms you have reached a shared understanding.

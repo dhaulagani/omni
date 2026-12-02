@@ -1,8 +1,8 @@
 # OMNI Capability Adapter: scaffold-exercises
-> Origin: core_skills (~\.gemini\config\skills\scaffold-exercises\SKILL.md)
-> Ingested: 2026-11-10 09:34:14
-> Classification: DISTINCT_CAPABILITY (Related: obsidian-retrieval-eval, Sim: 6%)
-> Categories: Code Minimization & Pragmatism, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence, Reverse Engineering & Inspection, Workflow & Planning
+> Ingested from: https://github.com/mattpocock/skills
+> Timestamp: 2026-12-01 09:00:56
+> Classification: EXACT_REVISION (Similarity: 100% with scaffold-exercises)
+> Categories: Code Minimization & Pragmatism, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence
 
 # Scaffold Exercises
 

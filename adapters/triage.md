@@ -1,8 +1,8 @@
 # OMNI Capability Adapter: triage
-> Origin: core_skills (~\.gemini\config\skills\triage\SKILL.md)
-> Ingested: 2026-11-10 09:34:14
-> Classification: DISTINCT_CAPABILITY (Related: ask-matt, Sim: 8%)
-> Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence, Reverse Engineering & Inspection, Workflow & Planning, Web Intelligence & Media
+> Ingested from: https://github.com/mattpocock/skills
+> Timestamp: 2026-12-01 09:00:56
+> Classification: EXACT_REVISION (Similarity: 100% with triage)
+> Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence
 
 # Triage
 
@@ -73,7 +73,7 @@ Show counts and a one-line summary per item. Let the maintainer pick.
 
 3. **Verify the claim.** Before any grilling, check that the claim holds up. For a bug, reproduce it from the reporter's steps. For a PR, confirm the diff does what it claims: check it out, run the relevant tests or commands. Report what happened: confirmed (with code path), failed, or insufficient detail (a strong `needs-info` signal). A confirmed verification makes a much stronger agent brief.
 
-4. **Grill (if needed).** If the request needs fleshing out, call the Skill tool twice, for "grilling" and "domain-modeling", and grill it into shape a round of questions at a time, sharpening domain terms and updating `CONTEXT.md`/ADRs inline as decisions land.
+4. **Grill (if needed).** If the request needs fleshing out, call the Skill tool twice, for "grilling" and "domain-modeling", and grill it into shape a round of questions at a time, sharpening domain terms and updating `GLOSSARY.md`/ADRs inline as decisions land.
 
 5. **Apply the outcome:**
    - `ready-for-agent`: post an agent brief comment ([AGENT-BRIEF.md](AGENT-BRIEF.md)).

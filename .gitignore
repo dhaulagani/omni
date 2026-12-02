@@ -1,5 +1,7 @@
 nodes.json
 omni_sync.tar.gz
 monitor.log
+obsidian_sync_state.json
+obsidian_sync.log
 __pycache__/
 *.pyc

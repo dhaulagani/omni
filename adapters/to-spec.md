@@ -1,8 +1,8 @@
 # OMNI Capability Adapter: to-spec
-> Origin: core_skills (~\.gemini\config\skills\to-spec\SKILL.md)
-> Ingested: 2026-11-10 09:34:14
-> Classification: DISTINCT_CAPABILITY (Related: setup-matt-pocock-skills, Sim: 8%)
-> Categories: Testing & Quality Assurance, Frontend & Human Design, Memory & Knowledge Continuity, Reverse Engineering & Inspection, Workflow & Planning
+> Ingested from: https://github.com/mattpocock/skills
+> Timestamp: 2026-12-01 09:00:56
+> Classification: EXACT_REVISION (Similarity: 100% with to-spec)
+> Categories: Testing & Quality Assurance, Frontend & Human Design, Memory & Knowledge Continuity
 
 This skill takes the current conversation context and codebase understanding and produces a spec. Do NOT interview the user; just synthesize what you already know.
 

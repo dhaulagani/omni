@@ -1,8 +1,8 @@
 # OMNI Capability Adapter: industrial-brutalist-ui
-> Origin: core_skills (~\.gemini\config\skills\industrial-brutalist-ui\SKILL.md)
-> Ingested: 2026-11-10 09:34:13
-> Classification: DISTINCT_CAPABILITY (Related: high-end-visual-design, Sim: 3%)
-> Categories: Testing & Quality Assurance, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence, Reverse Engineering & Inspection, Workflow & Planning, Web Intelligence & Media
+> Ingested from: https://github.com/nexu-io/open-design
+> Timestamp: 2026-12-02 09:02:56
+> Classification: EXACT_REVISION (Similarity: 100% with industrial-brutalist-ui)
+> Categories: Testing & Quality Assurance, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence
 
 # SKILL: Industrial Brutalism & Tactical Telemetry UI
 

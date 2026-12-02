@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: ctx-doctor
 > Ingested from: https://github.com/mksglu/context-mode
-> Timestamp: 2026-11-12 09:09:46
+> Timestamp: 2026-12-02 09:01:15
 > Classification: EXACT_REVISION (Similarity: 100% with ctx-doctor)
 > Categories: General Engineering
 

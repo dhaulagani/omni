@@ -1,8 +1,8 @@
 # OMNI Capability Adapter: git-guardrails-claude-code
-> Origin: core_skills (~\.gemini\config\skills\git-guardrails-claude-code\SKILL.md)
-> Ingested: 2026-11-10 09:34:13
-> Classification: DISTINCT_CAPABILITY (Related: craft-anything, Sim: 4%)
-> Categories: Testing & Quality Assurance, Frontend & Human Design, Reverse Engineering & Inspection, Workflow & Planning
+> Ingested from: https://github.com/mattpocock/skills
+> Timestamp: 2026-12-01 09:00:56
+> Classification: EXACT_REVISION (Similarity: 100% with git-guardrails-claude-code)
+> Categories: Testing & Quality Assurance, Frontend & Human Design
 
 # Setup Git Guardrails
 
@@ -26,7 +26,7 @@ Ask the user: install for **this project only** (`.claude/settings.json`) or **a
 
 ### 2. Copy the hook script
 
-The bundled script is at: [scripts/block-dangerous-git.sh](scripts/block-dangerous-git.sh)
+The bundled script is at: [scripts/block-dangerous-git.sh](../scripts/git-guardrails-claude-code/block-dangerous-git.sh)
 
 Copy it to the target location based on scope:
 

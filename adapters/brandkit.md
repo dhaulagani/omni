@@ -1,8 +1,8 @@
 # OMNI Capability Adapter: brandkit
-> Origin: core_skills (~\.gemini\config\skills\brandkit\SKILL.md)
-> Ingested: 2026-11-10 09:34:13
-> Classification: DISTINCT_CAPABILITY (Related: ponytail-audit, Sim: 3%)
-> Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence, Reverse Engineering & Inspection, Workflow & Planning, Web Intelligence & Media
+> Ingested from: https://github.com/nexu-io/open-design
+> Timestamp: 2026-12-02 09:02:56
+> Classification: EXACT_REVISION (Similarity: 100% with brandkit)
+> Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence
 
 # BRANDKIT IMAGE GENERATION SKILL
 
@@ -20,8 +20,8 @@ The output must feel:
 - brand-system driven
 - presentation-ready
 
-Do not generate generic logos.  
-Do not generate random mockups.  
+Do not generate generic logos.
+Do not generate random mockups.
 Do not generate messy AI moodboards.
 
 Create a complete brand world in one image.
@@ -50,7 +50,7 @@ The desired visual quality is inspired by premium brand-guidelines decks with:
 - logo repeated across multiple touchpoints
 - one strong brand idea per board
 
-The references are not a fixed style.  
+The references are not a fixed style.
 They define the quality bar, restraint, and presentation logic.
 
 ---
@@ -173,7 +173,7 @@ Examples:
 - `S` + sound wave / speech flow
 - `A` + ascent / architecture / momentum
 
-Do not make a boring letter icon.  
+Do not make a boring letter icon.
 Use negative space, cuts, folds, or geometry.
 
 ---
@@ -275,20 +275,20 @@ The board should have rhythm:
 Use this if no layout is specified:
 
 ## 1. Logo Cover
-Large logo and wordmark.  
-Minimal title.  
+Large logo and wordmark.
+Minimal title.
 Strong negative space.
 
 ## 2. Logo Construction
-Symbol breakdown, grid, geometry, or negative-space logic.  
+Symbol breakdown, grid, geometry, or negative-space logic.
 Show why the mark exists.
 
 ## 3. Digital Application
 Browser chrome, app header, terminal, dashboard fragment, or app icon.
 
 ## 4. Brand Essence
-One short tagline.  
-Large readable typography.  
+One short tagline.
+Large readable typography.
 Sparse composition.
 
 ## 5. Color System

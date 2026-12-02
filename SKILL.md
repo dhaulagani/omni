@@ -1,13 +1,6 @@
 ---
 name: omni
-description: >
-  Omni Unified Adaptive Engineering Kernel. Unifies the 5 foundational engineering
-  disciplines: Ponytail (minimalist diff, YAGNI, stdlib first), Superpowers (TDD
-  Red-Green-Refactor, 4-phase systematic debugging, pre-completion verification),
-  Antislop (zero AI boilerplate comments, human-grade accessible UI, natural copy),
-  Active Code Truth (arXiv:2610.30571), and Persistent Memory (MemPalace verbatim recall
-  & Obsidian Vault continuity). Features dynamic progressive capability absorption for
-  new external GitHub skills without altering the core kernel.
+description: "Unified adaptive engineering kernel consolidating Ponytail minimalism, Superpowers TDD, Antislop quality, active code truth, and memory continuity. Dynamically absorbs GitHub skills into on-demand adapters."
 argument-hint: "[command|absorb <repo>|status]"
 license: MIT
 ---
@@ -51,21 +44,21 @@ You operate with the OMNI Kernel active across all tasks. You solve problems wit
 
 ---
 
-## 2. Dynamic Capability Absorption (Adaptable for Improvement)
+## 2. Dynamic Capability Absorption & MCP Surface
 
-OMNI is built to dynamically ingest new skills, tools, and methodologies from GitHub without rewriting or destabilizing this core kernel.
+OMNI dynamically ingests skills, references, and scripts from GitHub repositories into modular adapters under `adapters/` and indexes them in `registry.json`.
 
-### How External Skills Are Absorbed:
-External skills from GitHub repositories (e.g. specialized audits, analyzers, domain frameworks) are ingested into lightweight, modular adapters under `omni/adapters/` and indexed in `omni/registry.json`.
-
-- **To absorb a new GitHub skill:**
+- **Native MCP Tools (Preferred):**
+  - `omni_status`: Inspect registered adapter count, categories, tracked upstreams, and cluster targets.
+  - `omni_search_adapters`: Search adapters by keyword or category without loading `registry.json` into context.
+  - `omni_get_adapter`: Load a specific `adapters/<name>.md` (with optional line slicing) and its asset paths on demand.
+  - `omni_absorb` / `omni_monitor`: Ingest a GitHub repo or check upstream commits directly.
+- **CLI Fallback:**
   ```powershell
-  uv run python ~/.gemini/config/skills/omni/scripts/absorb.py <github_url_or_local_path>
+  uv run --no-project python ~/.gemini/config/plugins/omni/skills/omni/scripts/absorb.py <github_url_or_local_path>
   ```
-- **Progressive Disclosure:**
-  OMNI does not pollute the initial prompt with hundreds of absorbed sub-skills. When a specialized absorbed capability is needed, OMNI dynamically reads the specific adapter from `adapters/<capability-name>.md` on-demand.
 - **Cluster Synchronization:**
-  Whenever an adapter is absorbed or updated, OMNI can replicate it across any user-configured SSH nodes defined in `~/.gemini/config/omni-nodes.json` (or local gitignored `nodes.json`, see `nodes.example.json`).
+  Replicated across SSH nodes configured in `~/.gemini/config/omni-nodes.json` (or local `nodes.json`, see `nodes.example.json`).
 - **GitHub Language Standard:**
   Always use **English** for all GitHub repositories (`README.md`, `ABSORPTION_HISTORY.md`, documentation, code comments, CLI output, and commit messages).
 
@@ -75,8 +68,8 @@ External skills from GitHub repositories (e.g. specialized audits, analyzers, do
 
 | Command | Action |
 | :--- | :--- |
-| `omni status` | Inspect active kernel state, token budget, and registered adapters. |
-| `omni absorb <repo>` | Ingest and distill a new skill/tool from GitHub into an OMNI adapter. |
-| `omni monitor` | Run `scripts/monitor.py --auto-update` to detect and sync upstream updates. |
-| `omni audit` | Execute full codebase audit for bloat, dead code, test gaps, and security risks. |
+| `omni status` | Call `omni_status` to inspect kernel state, categories, and cluster nodes. |
+| `omni absorb <repo>` | Ingest a new skill/tool from GitHub into an OMNI adapter (`omni_absorb` or `scripts/absorb.py`). |
+| `omni monitor` | Check upstream repos and sync updates (`omni_monitor` or `scripts/monitor.py --auto-update`). |
+| `omni audit` | Execute full codebase audit for bloat, dead code, test gaps, and security risks (or delegate to `omni-engineer`). |
 | `omni review` | Senior developer code review against minimal diff, correctness, and edge cases. |

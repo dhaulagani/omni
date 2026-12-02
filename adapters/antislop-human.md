@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: antislop-human
 > Ingested from: https://github.com/miqdadbadjuber/anti-slop
-> Timestamp: 2026-11-12 09:09:14
+> Timestamp: 2026-11-30 09:00:30
 > Classification: EXACT_REVISION (Similarity: 100% with antislop-human)
 > Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence
 
@@ -46,7 +46,9 @@
 
 ### The Contrast Checker
 
-The home of the contrast checker. Three layers, from most to least convenient:
+The home of the contrast checker. Four layers, from most to least convenient:
+
+**The MCP tool.** When this skill is loaded through the Claude plugin, call the `check_contrast` tool. It takes two required arguments, `foreground` and `background`, both hex colors (for example `foreground: "#777777"`, `background: "#FFFFFF"`), and returns the ratio and the verdict for both text sizes. Only the Claude plugin ships this tool; when it is unavailable, use the script.
 
 **The script.** When a script runtime is available and the file is present, run it instead of computing by hand. The script ships in this skill's folder (`contrast-check.py`, next to this `SKILL.md`). Run it with `python3` on macOS and Linux, `python` on Windows:
 

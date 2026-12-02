@@ -17,7 +17,7 @@ HISTORY_MD_PATH = os.path.join(OMNI_DIR, "ABSORPTION_HISTORY.md")
 GLOBAL_NODES_CONFIG = os.path.join(os.path.expanduser("~"), ".gemini", "config", "omni-nodes.json")
 
 IGNORED_DIRS = {".git", "tests", "test", "fixtures", "__pycache__", "node_modules", ".venv", "venv"}
-PROTECTED_SCRIPTS = {"absorb.py", "monitor.py"}
+PROTECTED_SCRIPTS = {"absorb.py", "monitor.py", "obsidian_session_sync.py", "run_obsidian_sync_hidden.vbs"}
 
 os.makedirs(ADAPTERS_DIR, exist_ok=True)
 os.makedirs(REFERENCES_DIR, exist_ok=True)
@@ -272,6 +272,12 @@ def _ingest_supporting_assets(skill_dir, scan_dir, skill_name, body):
         if not is_root_skill:
             body = re.sub(r'(\(|`)scripts/', rf'\1../scripts/{skill_name}/', body)
 
+    src_modules = os.path.join(skill_dir, "modules")
+    if os.path.isdir(src_modules):
+        dst_modules = os.path.join(REFERENCES_DIR, skill_name, "modules")
+        assets.extend(_copy_tree_safe(src_modules, dst_modules))
+        body = re.sub(r'(\(|`)modules/', rf'\1../references/{skill_name}/modules/', body)
+
     return body, assets
 
 def sanitize_source_path(source):
@@ -313,7 +319,16 @@ def absorb_source(source_path_or_url, sync=True):
     if is_git:
         work_dir = tempfile.mkdtemp(prefix="omni_absorb_")
         print(f"[*] Cloning repository to {work_dir}...")
-        res = subprocess.run(["git", "clone", "--depth", "1", source_path_or_url, work_dir], capture_output=True, text=True)
+        clone_env = {**os.environ, "GIT_TERMINAL_PROMPT": "0"}
+        res = subprocess.run(
+            ["git", "clone", "--depth", "1", source_path_or_url, work_dir],
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            errors="replace",
+            env=clone_env,
+            timeout=120,
+        )
         if res.returncode != 0:
             print(f"[!] Clone failed: {res.stderr}")
             shutil.rmtree(work_dir, ignore_errors=True)
@@ -441,10 +456,10 @@ def load_cluster_nodes():
     for item in raw_nodes:
         if isinstance(item, str) and item.strip():
             host = item.strip()
-            nodes.append({"name": host, "host": host, "remote_dir": "~/.gemini/config/skills/omni", "shell": "posix"})
+            nodes.append({"name": host, "host": host, "remote_dir": "~/.gemini/config/plugins/omni/skills/omni", "shell": "posix"})
         elif isinstance(item, dict) and item.get("enabled", True) and item.get("host"):
             host = str(item["host"]).strip()
-            rdir = str(item.get("remote_dir") or "~/.gemini/config/skills/omni").strip().rstrip("\\/")
+            rdir = str(item.get("remote_dir") or "~/.gemini/config/plugins/omni/skills/omni").strip().rstrip("\\/")
             shell = str(item.get("shell") or ("powershell" if re.match(r"^[A-Za-z]:", rdir) else "posix")).lower()
             nodes.append({
                 "name": str(item.get("name") or host).strip(),
@@ -472,12 +487,19 @@ def sync_to_cluster(nodes=None, runner=None):
     os.close(bundle_fd)
     synced, failed = [], []
     try:
+        def _tar_filter(tarinfo):
+            parts = tarinfo.name.replace("\\", "/").split("/")
+            if "__pycache__" in parts or tarinfo.name.endswith(".pyc"):
+                return None
+            return tarinfo
+
         with tarfile.open(bundle_path, "w:gz") as tar:
             for item in ["SKILL.md", "README.md", "registry.json", "ABSORPTION_HISTORY.md", "adapters", "references", "scripts"]:
                 full_item = os.path.join(OMNI_DIR, item)
                 if os.path.exists(full_item):
-                    tar.add(full_item, arcname=item)
+                    tar.add(full_item, arcname=item, filter=_tar_filter)
 
+        ssh_opts = ["-o", "BatchMode=yes", "-o", "ConnectTimeout=10"]
         for node in target_nodes:
             name = node.get("name") or node["host"]
             host = node["host"]
@@ -487,16 +509,16 @@ def sync_to_cluster(nodes=None, runner=None):
             try:
                 if shell == "powershell":
                     mk_cmd = f"powershell -Command \"New-Item -ItemType Directory -Path '{remote_dir}' -Force | Out-Null\""
-                    ex_cmd = f"powershell -Command \"tar -xzf '{remote_tar}' -C '{remote_dir}'; Remove-Item '{remote_tar}' -Force\""
+                    ex_cmd = f"powershell -Command \"tar -xzf '{remote_tar}' -C '{remote_dir}'; $ec=$LASTEXITCODE; Remove-Item '{remote_tar}' -Force -ErrorAction SilentlyContinue; if ($ec -ne 0) {{ exit $ec }}\""
                 else:
                     r_expr = _posix_remote_expr(remote_dir)
                     t_expr = f"{r_expr}/omni_sync.tar.gz" if r_expr.startswith('"$HOME') else f'"{remote_tar}"'
                     mk_cmd = f"mkdir -p {r_expr}"
                     ex_cmd = f"tar -xzf {t_expr} -C {r_expr} && rm -f {t_expr}"
 
-                run_cmd(["ssh", host, mk_cmd], check=True)
-                run_cmd(["scp", bundle_path, f"{host}:{remote_tar}"], check=True)
-                run_cmd(["ssh", host, ex_cmd], check=True)
+                run_cmd(["ssh", *ssh_opts, host, mk_cmd], check=True)
+                run_cmd(["scp", *ssh_opts, bundle_path, f"{host}:{remote_tar}"], check=True)
+                run_cmd(["ssh", *ssh_opts, host, ex_cmd], check=True)
                 synced.append(name)
                 print(f"  [v] Node {name} synchronized.")
             except Exception as e:

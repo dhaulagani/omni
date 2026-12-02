@@ -130,6 +130,7 @@ OMNI stands on the shoulders of open-source engineering workflows and agent skil
 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Panniantong | Multi-platform web & social retrieval bridge | 1 |
 | [alexgreensh/anidoodle](https://github.com/alexgreensh/anidoodle) | alexgreensh | Interactive vector animation authoring | 1 |
 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | HKUDS | Automated CLI-wrapper generation for applications | 1 |
+| [edsmashd/sandbagging-audit-skill](https://github.com/edsmashd/sandbagging-audit-skill) | Edward Ashdown (@Ashyedra) | Sandbagging & hidden-downgrade codebase audit (`SA01`–`SA20`) + stdlib scanners | 1 |
 | Android CLI Plugin | Android Developer Tools Team | Android CLI, Compose Preview, Device Hub integrations | 3 |
 
 ---

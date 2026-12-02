@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: release
 > Ingested from: https://github.com/mksglu/context-mode
-> Timestamp: 2026-11-12 09:09:46
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 9% with antislop)
+> Timestamp: 2026-12-02 09:01:15
+> Classification: EXACT_REVISION (Similarity: 100% with release)
 > Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Memory & Knowledge Continuity
 
 Release context-mode v2 (ADR-0013). Starting the skill is the approval for this release; the preview in step 6 is for information, not a second approval. Stop and report at the first step that fails; do not retry a failed step with a different method.

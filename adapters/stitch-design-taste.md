@@ -1,8 +1,8 @@
 # OMNI Capability Adapter: stitch-design-taste
-> Origin: core_skills (~\.gemini\config\skills\stitch-design-taste\SKILL.md)
-> Ingested: 2026-11-10 09:34:14
-> Classification: DISTINCT_CAPABILITY (Related: ctx-insight, Sim: 4%)
-> Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence, Reverse Engineering & Inspection, Workflow & Planning, Web Intelligence & Media
+> Ingested from: https://github.com/nexu-io/open-design
+> Timestamp: 2026-12-02 09:02:57
+> Classification: EXACT_REVISION (Similarity: 100% with stitch-design-taste)
+> Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence
 
 # Stitch Design Taste — Semantic Design System Skill
 
@@ -12,7 +12,7 @@ This skill generates `DESIGN.md` files optimized for Google Stitch screen genera
 The generated `DESIGN.md` serves as the **single source of truth** for prompting Stitch to generate new screens that align with a curated, high-agency design language. Stitch interprets design through **"Visual Descriptions"** supported by specific color values, typography specs, and component behaviors.
 
 ## Prerequisites
-- Access to Google Stitch via [labs.google/stitch](https://labs.google/stitch)
+- Access to Google Stitch via [labs.google.com/stitch](https://labs.google.com/stitch)
 - Optionally: Stitch MCP Server for programmatic integration with Cursor, Antigravity, or Gemini CLI
 
 ## The Goal

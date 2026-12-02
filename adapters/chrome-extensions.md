@@ -1,8 +1,8 @@
 # OMNI Capability Adapter: chrome-extensions
-> Origin: plugin:modern-web-guidance-plugin (~\.gemini\config\plugins\modern-web-guidance-plugin\skills\chrome-extensions\SKILL.md)
-> Ingested: 2026-11-10 09:34:14
-> Classification: DISTINCT_CAPABILITY (Related: domain-modeling, Sim: 7%)
-> Categories: Code Minimization & Pragmatism, Debugging & Root Cause, Frontend & Human Design, AST & Code Intelligence, Reverse Engineering & Inspection, Workflow & Planning, Web Intelligence & Media
+> Ingested from: https://github.com/GoogleChrome/modern-web-guidance
+> Timestamp: 2026-12-01 09:00:20
+> Classification: EXACT_REVISION (Similarity: 100% with chrome-extensions)
+> Categories: Code Minimization & Pragmatism, Debugging & Root Cause, Frontend & Human Design, AST & Code Intelligence
 
 # Chrome Extensions
 
@@ -28,7 +28,7 @@ These address the most common causes of broken extensions. Violating any produce
    (just remove the "icons" and "default_icon" fields — Chrome uses a default icon)
 ```
 
-**If you include icon references, you MUST create the actual image files.** Generate them with a script (see `references/extensions/icons.md`) or leave them out. Never reference non-existent files.
+**If you include icon references, you MUST create the actual image files.** Generate them with a script (see `../references/chrome-extensions/extensions/icons.md`) or leave them out. Never reference non-existent files.
 
 #### 2. Side panel: you MUST provide a way to open it
 
@@ -42,7 +42,7 @@ chrome.action.onClicked.addListener(async (tab) => {
 });
 ```
 
-If the extension has both a popup AND side panel, add a button in the popup that calls `chrome.sidePanel.open()`. Alternatively, use `chrome.sidePanel.setPanelBehavior({ openPanelOnActionClick: true })` — but the property is `openPanelOnActionClick`, NOT `openPanelOnActionIconClick`; the "Icon" variant causes a synchronous TypeError that silently aborts the service worker. Do NOT also define `default_popup` when using `setPanelBehavior`. See `references/extensions/side-panel.md`.
+If the extension has both a popup AND side panel, add a button in the popup that calls `chrome.sidePanel.open()`. Alternatively, use `chrome.sidePanel.setPanelBehavior({ openPanelOnActionClick: true })` — but the property is `openPanelOnActionClick`, NOT `openPanelOnActionIconClick`; the "Icon" variant causes a synchronous TypeError that silently aborts the service worker. Do NOT also define `default_popup` when using `setPanelBehavior`. See `../references/chrome-extensions/extensions/side-panel.md`.
 
 #### 3. Code execution: sandboxed iframes ONLY
 
@@ -68,12 +68,12 @@ iframe.src = URL.createObjectURL(new Blob([doc], { type: 'text/html' }));
 iframe.srcdoc = `<style>${css}</style>${html}<script>${js}<\/script>`;
 ```
 
-See `references/extensions/csp-sandbox.md` for full details.
+See `../references/chrome-extensions/extensions/csp-sandbox.md` for full details.
 
 #### 4. `tab.url` requires the `tabs` permission
 
 Without it, `tab.url` silently returns `undefined` — no error thrown. See
-`references/extensions/permissions.md`.
+`../references/chrome-extensions/extensions/permissions.md`.
 
 #### 5. Always use async/await — never `.then()` chains
 
@@ -117,7 +117,7 @@ async function highlightAll(elements) {
 }
 ```
 
-See `references/extensions/content-scripts.md`.
+See `../references/chrome-extensions/extensions/content-scripts.md`.
 
 #### 7. Service workers are ephemeral — never store state in variables
 
@@ -135,7 +135,7 @@ chrome.tabs.onUpdated.addListener(async (tabId, changeInfo) => {
 });
 ```
 
-Use `chrome.alarms` instead of `setTimeout`/`setInterval`. See `references/extensions/service-worker.md`.
+Use `chrome.alarms` instead of `setTimeout`/`setInterval`. See `../references/chrome-extensions/extensions/service-worker.md`.
 
 #### 8. chrome.identity: extension ID differs between dev and production
 
@@ -146,11 +146,11 @@ To stabilize the ID during development, add a `"key"` field to manifest.json:
 2. Extract the public key from the .crx
 3. Add `"key": "MIIBIjANBgkqh..."` to manifest.json
 
-Always document: "After publishing to the Chrome Web Store, update the OAuth client with the store-assigned extension ID." See `references/extensions/auth-identity.md`.
+Always document: "After publishing to the Chrome Web Store, update the OAuth client with the store-assigned extension ID." See `../references/chrome-extensions/extensions/auth-identity.md`.
 
 #### 9. Context menus: show user feedback after action
 
-When a context menu item performs an action (save, copy, etc.), confirm it to the user. Use a notification, badge flash, or injected toast — don't let actions happen silently. See `references/extensions/context-menus.md` for a complete toast implementation.
+When a context menu item performs an action (save, copy, etc.), confirm it to the user. Use a notification, badge flash, or injected toast — don't let actions happen silently. See `../references/chrome-extensions/extensions/context-menus.md` for a complete toast implementation.
 
 #### 10. Prompt API: available in service workers, popup, and side panel
 
@@ -161,7 +161,7 @@ const params = await LanguageModel.params();
 // { defaultTopK: 3, maxTopK: 128, defaultTemperature: 1, maxTemperature: 2 }
 ```
 
-For general Prompt API patterns (availability checks, session creation, streaming), use the `modern-web-guidance` skill. See `references/extensions/prompt-api.md` for the extension-specific wiring example.
+For general Prompt API patterns (availability checks, session creation, streaming), use the `modern-web-guidance` skill. See `../references/chrome-extensions/extensions/prompt-api.md` for the extension-specific wiring example.
 
 #### 11. `chrome.action` API requires `action` in manifest
 
@@ -184,7 +184,7 @@ await chrome.action.setBadgeText({ text: '5' });
 `activeTab` grants temporary access to the current tab ONLY on a direct user gesture (action
 icon click, context menu item, keyboard shortcut, omnibox suggestion) — NOT from a button click
 inside a side panel or popup. Use `tabs` + `host_permissions` instead. See
-`references/extensions/permissions.md` and `references/extensions/side-panel.md`.
+`../references/chrome-extensions/extensions/permissions.md` and `../references/chrome-extensions/extensions/side-panel.md`.
 
 #### 13. DevTools panel URLs are relative to the extension root
 
@@ -199,7 +199,7 @@ chrome.devtools.panels.create("My Panel", "", "panel/panel.html");
 chrome.devtools.panels.create("My Panel", "", "devtools/panel/panel.html");
 ```
 
-See `references/extensions/devtools.md`.
+See `../references/chrome-extensions/extensions/devtools.md`.
 
 #### 14. Offscreen documents have NO access to most chrome.* APIs
 
@@ -219,7 +219,7 @@ chrome.action.setBadgeText({ text: 'REC' }); // TypeError
 - `chrome.runtime.getURL`
 - Standard Web APIs (DOM, fetch, MediaRecorder, Canvas, Web Audio, etc.)
 
-**Rule of thumb:** Offscreen documents do the Web API work (recording, parsing, audio). The service worker does all chrome.* API work (downloads, badge updates, notifications). Use `chrome.runtime.sendMessage` to bridge between them. See `references/extensions/message-passing.md`.
+**Rule of thumb:** Offscreen documents do the Web API work (recording, parsing, audio). The service worker does all chrome.* API work (downloads, badge updates, notifications). Use `chrome.runtime.sendMessage` to bridge between them. See `../references/chrome-extensions/extensions/message-passing.md`.
 
 #### 15. Notifications and badge icons must reference real image files
 
@@ -236,7 +236,7 @@ chrome.notifications.create('reminder', {
 });
 
 // ✅ Generate a data URL at runtime via OffscreenCanvas — no file needed.
-// See `references/extensions/icons.md` for a reusable implementation.
+// See `../references/chrome-extensions/extensions/icons.md` for a reusable implementation.
 const iconUrl = await getIconDataUrl();
 chrome.notifications.create('reminder', { type: 'basic', iconUrl, title: 'Reminder', message: 'Time is up!' });
 ```
@@ -290,7 +290,7 @@ chrome.action.onClicked.addListener(async (tab) => {
 
 This pattern applies to any chrome API that manages exclusive resources:
 `chrome.tabCapture`, `chrome.desktopCapture`, `chrome.offscreen.createDocument` (only one
-offscreen document allowed at a time). See `references/extensions/media-capture.md`.
+offscreen document allowed at a time). See `../references/chrome-extensions/extensions/media-capture.md`.
 
 #### 17. `chrome.desktopCapture` requires a target tab with URL access
 
@@ -316,7 +316,7 @@ chrome.desktopCapture.chooseDesktopMedia(['screen', 'window'], tab, (streamId) =
 });
 ```
 
-**Note:** Prefer `chrome.tabCapture.getMediaStreamId()` for tab-only recording. Use `chrome.desktopCapture` only when the user should choose which screen/window to capture. See `references/extensions/media-capture.md`.
+**Note:** Prefer `chrome.tabCapture.getMediaStreamId()` for tab-only recording. Use `chrome.desktopCapture` only when the user should choose which screen/window to capture. See `../references/chrome-extensions/extensions/media-capture.md`.
 
 #### 18. User scripts: four non-obvious pitfalls
 
@@ -328,7 +328,7 @@ user automation — not for extension-bundled scripts.
 - **Messaging requires explicit opt-in.** Call `configureWorld({ messaging: true })` first; listen on `runtime.onUserScriptMessage`, not `runtime.onMessage`.
 - **`ScriptSource` constraint:** each `js` entry must have exactly one of `code` or `file`. **`id` constraint:** cannot start with `_`.
 
-See `references/extensions/user-scripts.md`.
+See `../references/chrome-extensions/extensions/user-scripts.md`.
 
 #### 19. `chrome.windows` has NO `.query()` method — use `getAll`, `getLastFocused`, or `getCurrent`
 
@@ -345,7 +345,7 @@ const current = await chrome.windows.getCurrent({ populate: true });
 const all     = await chrome.windows.getAll({ populate: true });
 ```
 
-**`chrome.windows` methods:** `getAll`, `getLastFocused`, `getCurrent`, `get(windowId)`, `create`, `update`, `remove`. See `references/extensions/tab-management.md`.
+**`chrome.windows` methods:** `getAll`, `getLastFocused`, `getCurrent`, `get(windowId)`, `create`, `update`, `remove`. See `../references/chrome-extensions/extensions/tab-management.md`.
 
 #### 20. `chrome.permissions.request()` in the service worker must be called with no `await` before it in the message listener
 
@@ -354,7 +354,7 @@ to the service worker's `onMessage` listener — but only for that one synchrono
 listener does an `await` (even a short delay) before calling `chrome.permissions.request()`, the
 gesture is gone and the call throws `"This function must be called during a user gesture"`. Call
 it as the first thing in the listener, with nothing awaited before it — see
-`references/extensions/permissions.md`.
+`../references/chrome-extensions/extensions/permissions.md`.
 
 ### Always Manifest V3
 
@@ -389,7 +389,7 @@ Create it the moment any of these happen:
 - You're building a new extension that will clearly end up on the store
 - The user asks about store listing requirements
 
-Use the template in `references/webstore/chromewebstore-template.md` as your starting point. Read it
+Use the template in `../references/chrome-extensions/webstore/chromewebstore-template.md` as your starting point. Read it
 before generating the file.
 
 #### When to update CHROMEWEBSTORE.md
@@ -433,15 +433,15 @@ how it was built. Strip any mention of APIs, libraries, frameworks, or code patt
 
 ### CHROMEWEBSTORE.md Sections
 
-Read `references/webstore/chromewebstore-template.md` before generating the file — it defines
+Read `../references/chrome-extensions/webstore/chromewebstore-template.md` before generating the file — it defines
 what each section covers and how to fill it out. The highest-risk section is Permissions
 Justification: write a specific plain-English reason per permission and per host_permission.
-"Needed for the extension to work" will be rejected. Read `references/webstore/privacy-policy.md`
+"Needed for the extension to work" will be rejected. Read `../references/chrome-extensions/webstore/privacy-policy.md`
 for guidance on generating a privacy policy.
 
 ### Pre-Publish Checklist
 
-Before submission, run through `references/webstore/review-checklist.md`. The most common
+Before submission, run through `../references/chrome-extensions/webstore/review-checklist.md`. The most common
 first-submission failures:
 - Every permission and host_permission must have a specific justification (not "needed to work")
 - Privacy policy URL must be live and match the data use disclosure form
@@ -450,7 +450,7 @@ first-submission failures:
 
 ### Store Listing Copy Guidelines
 
-For copy guidelines and common rejection reasons, see `references/webstore/store-listing.md`.
+For copy guidelines and common rejection reasons, see `../references/chrome-extensions/webstore/store-listing.md`.
 Key rule: lead with function ("Highlights search terms on any webpage"), not feeling ("Enjoy
 searching again").
 
@@ -462,29 +462,29 @@ For detailed API patterns and publishing guidance, read the relevant file BEFORE
 
 | Topic | Reference |
 |-------|-----------|
-| Permissions | `references/extensions/permissions.md` |
-| Side panels | `references/extensions/side-panel.md` |
-| Content scripts & DOM | `references/extensions/content-scripts.md` |
-| Popups | `references/extensions/popup-ui.md` |
-| Service worker lifetime | `references/extensions/service-worker.md` |
-| Code execution & CSP | `references/extensions/csp-sandbox.md` |
-| API calls | `references/extensions/api-calling.md` |
-| Declarative Net Request | `references/extensions/declarative-net-request.md` |
-| Chrome Prompt API | `references/extensions/prompt-api.md` |
-| DevTools panels | `references/extensions/devtools.md` |
-| Authentication | `references/extensions/auth-identity.md` |
-| Context menus | `references/extensions/context-menus.md` |
-| Omnibox | `references/extensions/omnibox.md` |
-| Storage | `references/extensions/storage.md` |
-| Tab & window management | `references/extensions/tab-management.md` |
-| Tab/desktop capture | `references/extensions/media-capture.md` |
-| User scripts | `references/extensions/user-scripts.md` |
-| Message passing | `references/extensions/message-passing.md` |
-| Icons | `references/extensions/icons.md` |
-| CHROMEWEBSTORE.md template | `references/webstore/chromewebstore-template.md` |
-| Privacy policy guidance | `references/webstore/privacy-policy.md` |
-| Pre-publish review checklist | `references/webstore/review-checklist.md` |
-| Store listing tips & rejections | `references/webstore/store-listing.md` |
+| Permissions | `../references/chrome-extensions/extensions/permissions.md` |
+| Side panels | `../references/chrome-extensions/extensions/side-panel.md` |
+| Content scripts & DOM | `../references/chrome-extensions/extensions/content-scripts.md` |
+| Popups | `../references/chrome-extensions/extensions/popup-ui.md` |
+| Service worker lifetime | `../references/chrome-extensions/extensions/service-worker.md` |
+| Code execution & CSP | `../references/chrome-extensions/extensions/csp-sandbox.md` |
+| API calls | `../references/chrome-extensions/extensions/api-calling.md` |
+| Declarative Net Request | `../references/chrome-extensions/extensions/declarative-net-request.md` |
+| Chrome Prompt API | `../references/chrome-extensions/extensions/prompt-api.md` |
+| DevTools panels | `../references/chrome-extensions/extensions/devtools.md` |
+| Authentication | `../references/chrome-extensions/extensions/auth-identity.md` |
+| Context menus | `../references/chrome-extensions/extensions/context-menus.md` |
+| Omnibox | `../references/chrome-extensions/extensions/omnibox.md` |
+| Storage | `../references/chrome-extensions/extensions/storage.md` |
+| Tab & window management | `../references/chrome-extensions/extensions/tab-management.md` |
+| Tab/desktop capture | `../references/chrome-extensions/extensions/media-capture.md` |
+| User scripts | `../references/chrome-extensions/extensions/user-scripts.md` |
+| Message passing | `../references/chrome-extensions/extensions/message-passing.md` |
+| Icons | `../references/chrome-extensions/extensions/icons.md` |
+| CHROMEWEBSTORE.md template | `../references/chrome-extensions/webstore/chromewebstore-template.md` |
+| Privacy policy guidance | `../references/chrome-extensions/webstore/privacy-policy.md` |
+| Pre-publish review checklist | `../references/chrome-extensions/webstore/review-checklist.md` |
+| Store listing tips & rejections | `../references/chrome-extensions/webstore/store-listing.md` |
 
 ## Output Checklist
 

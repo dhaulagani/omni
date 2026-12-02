@@ -1,0 +1,29 @@
+# OMNI Capability Adapter: webgl-pixel-reveal-gallery
+> Ingested from: https://github.com/nexu-io/open-design
+> Timestamp: 2026-12-02 09:02:56
+> Classification: EXACT_REVISION (Similarity: 100% with webgl-pixel-reveal-gallery)
+> Categories: Frontend & Human Design
+
+# Pixel Reveal Gallery
+
+Produce a single self-contained `index.html` — A scroll-reactive masonry gallery (Three.js + GSAP) where each image develops from a pixel/grid dissolve on viewport entry, with a split-text heading and click-to-fullscreen Flip.
+
+## Why this is a powered artifact
+
+OpenDesign detects `getContext('webgl2')` / heavy WebGL and renders this file in **powered preview** (a cross-origin-isolated iframe). The full GPU + scroll pipeline runs; no opaque-sandbox workarounds are needed.
+
+## Resource map
+
+```
+webgl-pixel-reveal-gallery/
+├── SKILL.md          ← you're reading this
+├── example.html      ← the complete, working artifact (READ FIRST)
+└── (assets, if any)
+```
+
+## Credits / attribution
+
+- effect: J0SUKE / Codrops (MIT)
+- imagery: Original (AI-generated)
+
+Keep any bundled LICENSE and on-screen credit intact. Replace imagery only with license-clean assets (original / AI, Lummi.ai, Unsplash/Pexels — never scraped imagery).

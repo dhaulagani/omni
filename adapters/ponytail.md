@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: ponytail
-> Ingested from: C:\Apps\ponytail
-> Timestamp: 2026-11-10 09:30:59
+> Ingested from: https://github.com/DietrichGebert/ponytail
+> Timestamp: 2026-11-23 09:00:33
 > Classification: EXACT_REVISION (Similarity: 100% with ponytail)
 > Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence
 

@@ -1,8 +1,8 @@
 # OMNI Capability Adapter: setup-pre-commit
-> Origin: core_skills (~\.gemini\config\skills\setup-pre-commit\SKILL.md)
-> Ingested: 2026-11-10 09:34:14
-> Classification: DISTINCT_CAPABILITY (Related: ponytail-review, Sim: 8%)
-> Categories: Testing & Quality Assurance, AST & Code Intelligence, Reverse Engineering & Inspection, Web Intelligence & Media
+> Ingested from: https://github.com/mattpocock/skills
+> Timestamp: 2026-12-01 09:00:56
+> Classification: EXACT_REVISION (Similarity: 100% with setup-pre-commit)
+> Categories: Testing & Quality Assurance, AST & Code Intelligence
 
 # Setup Pre-Commit Hooks
 

@@ -1,8 +1,8 @@
 # OMNI Capability Adapter: imagegen-frontend-web
-> Origin: core_skills (~\.gemini\config\skills\imagegen-frontend-web\SKILL.md)
-> Ingested: 2026-11-10 09:34:13
-> Classification: DISTINCT_CAPABILITY (Related: image-to-code, Sim: 8%)
-> Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence, Reverse Engineering & Inspection, Workflow & Planning, Web Intelligence & Media
+> Ingested from: https://github.com/nexu-io/open-design
+> Timestamp: 2026-12-02 09:02:57
+> Classification: EXACT_REVISION (Similarity: 100% with imagegen-frontend-web)
+> Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence
 
 # HARD OUTPUT RULE — READ FIRST
 

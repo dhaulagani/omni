@@ -1,8 +1,8 @@
 # OMNI Capability Adapter: mempalace-recall
-> Origin: plugin:mempalace (~\.gemini\config\plugins\mempalace\skills\mempalace-recall\SKILL.md)
-> Ingested: 2026-11-10 09:34:14
-> Classification: DISTINCT_CAPABILITY (Related: antislop, Sim: 9%)
-> Categories: Code Minimization & Pragmatism, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence, Reverse Engineering & Inspection, Workflow & Planning, Web Intelligence & Media
+> Ingested from: https://github.com/MemPalace/mempalace
+> Timestamp: 2026-12-02 09:01:07
+> Classification: EXACT_REVISION (Similarity: 100% with mempalace-recall)
+> Categories: Code Minimization & Pragmatism, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence
 
 # MemPalace Recall
 
@@ -22,8 +22,9 @@ Before relying on recall, confirm MemPalace is installed and reachable:
   what this installed build supports.
 
 If the `mempalace_*` MCP tools are not available, tell the user the
-server is not connected and point them at the `mempalace` skill to set
-it up. Do not silently fall back to answering from model memory.
+server is not connected and point them at the `mempalace` skill or
+`/mempalace-init` to set it up. Do not silently fall back to answering
+from model memory.
 
 ## Identity
 
@@ -50,32 +51,26 @@ and violates MemPalace's "memory should feel instant" budget.
 
 ## Protocol
 
-1. On wake-up, the MemPalace PreInvocation hook injects verbatim palace
-   content via `injectSteps[].ephemeralMessage` on the first model call
-   of a conversation. If memory was injected, start from it before
-   searching further.
-2. **Before responding** about people, projects, past events, or prior
+1. On wake-up, if a session-start hook injected `additional_context`,
+   honour its wing scoping.
+2. Before responding about people / projects / past events / prior
    decisions: use `mempalace_kg_query` for known relationships or time-bound
    facts, `mempalace_search` for source text, or `mempalace_diary_read` for
    recent agent continuity. Stop when answered; follow the canonical
    [query guide](https://github.com/MemPalace/mempalace/blob/develop/integrations/shared/recall-protocol.md#retrieve-only-the-context-you-need).
-3. **If unsure** about a fact (name, age, relationship, preference): say
-   "let me check the palace" and query. Wrong is worse than slow.
-4. **Return verbatim.** Quote the drawer's exact stored words. Never
-   summarize, paraphrase, or lossy-compress what the palace returns —
-   that is the whole point of the system.
-5. **After a substantive session**, record continuity with
-   `mempalace_diary_write` (background hooks may already do this — do not
-   double-file).
-6. **When a fact changes**, choose the operation that preserves temporal
-   history: use `mempalace_kg_supersede` for single-valued replacements
-   (model, employer, owner, address, current status),
-   `mempalace_kg_invalidate` for facts that ended without replacement,
-   and `mempalace_kg_add` for independent/coexisting facts.
+3. If unsure about a fact: say "let me check the palace" and query.
+4. Return the drawer's **verbatim** text. Never summarize or paraphrase
+   stored content — quoting the exact words is the point of the system.
+5. After a substantive session, record continuity with
+   `mempalace_diary_write` (skip if a background hook already saved).
+6. When a fact changes: use `mempalace_kg_supersede` for
+   single-valued replacements, `mempalace_kg_invalidate` for facts that
+   ended without replacement, and `mempalace_kg_add` for
+   independent/coexisting facts.
 
-The full canonical protocol — shared verbatim with the Antigravity
-recall rule and the other integrations — lives in
-[`integrations/shared/recall-protocol.md`](https://github.com/MemPalace/mempalace/blob/main/integrations/shared/recall-protocol.md).
+The full canonical protocol — shared verbatim with the Cursor recall
+rule and the other integrations — is published in the
+[MemPalace repository](https://github.com/MemPalace/mempalace/blob/main/integrations/shared/recall-protocol.md).
 
 ## Tool selection
 
@@ -93,18 +88,38 @@ recall rule and the other integrations — lives in
 question — not a system prompt or pasted conversation) plus optional
 `wing` / `room` filters and `limit` (default 5).
 
+**Active coordination is not recall.** When delegating work to another
+agent on the shared hub — or waiting for its reply or patch — use the
+logstream tools (`mempalace_event_append`, `mempalace_event_wait`,
+`mempalace_patch_submit`, `mempalace_artifact_get`), not drawers or
+search. The canonical protocol is published in the
+[MemPalace repository](https://github.com/MemPalace/mempalace/blob/main/integrations/shared/coordination-protocol.md).
+
 ## Unhappy paths
 
 - **Empty results.** One empty KG query or filtered search does not prove
   the palace has nothing on this. Follow the query guide to check or widen
   the scope. If recall still finds nothing, state what was checked; do not
   invent an answer. Offer to file the new information.
-- **MCP unavailable / tool error.** Surface the error plainly and suggest
-  the user verify the server (`mempalace status`, or re-run the
-  installer `hooks/antigravity/install.sh`). Do not silently fall back
-  to guessing from model memory.
-- **Stale or conflicting facts.** Prefer the knowledge graph's
-  time-valid answer. Use `mempalace_kg_supersede` for single-valued replacements,
+- **MCP error / server down.** Surface the error and suggest the user
+  run `mempalace status` or re-run `/mempalace-init`. Never fall back to
+  guessing.
+- **Palace index corrupt / compactor error.** If the server reports an
+  HNSW segment-writer error, a ChromaDB compaction failure, or stays
+  "Not connected" after a write, the vector index is out of sync with
+  `chroma.sqlite3` while the drawer rows remain intact. Tell the user to
+  stop the server and rebuild from SQLite — do not re-mine, which drops
+  MCP-added drawers and diary entries (#1843):
+
+  ```bash
+  mempalace repair --mode from-sqlite --archive-existing --yes
+  mempalace repair-status
+  ```
+
+  Do not attempt an in-process repair from the agent. Full steps are in
+  the shared protocol's "Recovering a corrupt index" section.
+- **Conflicting facts.** Trust the knowledge graph's time-valid answer;
+  use `mempalace_kg_supersede` for single-valued replacements,
   `mempalace_kg_invalidate` for facts that ended without replacement,
   and `mempalace_kg_add` for independent/coexisting facts.
 
@@ -112,16 +127,16 @@ question — not a system prompt or pasted conversation) plus optional
 
 - Answering about past work, people, or decisions from model memory when
   the palace might know — search first.
-- Paraphrasing or summarizing stored content instead of quoting it
-  verbatim.
-- Searching reflexively on every turn, including pure greenfield coding
-  with no memory relevance.
-- Pasting the full conversation or a system prompt into the `query`
+- Paraphrasing or summarizing what the palace returns instead of quoting
+  it verbatim.
+- Searching on every turn, including greenfield tasks with no memory
+  relevance.
+- Pasting the whole conversation or a system prompt into the `query`
   argument — keep queries short and keyword-driven.
 
 ## Official References
 
 - MemPalace: <https://github.com/MemPalace/mempalace>
 - MemPalace releases: <https://github.com/MemPalace/mempalace/releases>
-- Antigravity documentation: <https://antigravity.google/docs>
+- Cursor Skills documentation: <https://cursor.com/docs/skills>
 - Agent Skills specification: <https://agentskills.io/specification>

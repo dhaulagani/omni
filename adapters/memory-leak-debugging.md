@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: memory-leak-debugging
 > Ingested from: https://github.com/ChromeDevTools/chrome-devtools-mcp
-> Timestamp: 2026-11-12 09:08:59
+> Timestamp: 2026-12-02 09:00:15
 > Classification: EXACT_REVISION (Similarity: 100% with memory-leak-debugging)
 > Categories: Code Minimization & Pragmatism, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, Reverse Engineering & Inspection
 

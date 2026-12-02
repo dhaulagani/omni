@@ -1,8 +1,8 @@
 # OMNI Capability Adapter: migrate-to-shoehorn
-> Origin: core_skills (~\.gemini\config\skills\migrate-to-shoehorn\SKILL.md)
-> Ingested: 2026-11-10 09:34:13
-> Classification: DISTINCT_CAPABILITY (Related: git-guardrails-claude-code, Sim: 6%)
-> Categories: Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, Workflow & Planning
+> Ingested from: https://github.com/mattpocock/skills
+> Timestamp: 2026-12-01 09:00:56
+> Classification: EXACT_REVISION (Similarity: 100% with migrate-to-shoehorn)
+> Categories: Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design
 
 # Migrate to Shoehorn
 

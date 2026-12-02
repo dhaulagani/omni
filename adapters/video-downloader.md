@@ -1,0 +1,33 @@
+# OMNI Capability Adapter: video-downloader
+> Ingested from: https://github.com/nexu-io/open-design
+> Timestamp: 2026-12-02 09:02:58
+> Classification: EXACT_REVISION (Similarity: 100% with video-downloader)
+> Categories: Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence, Reverse Engineering & Inspection
+
+# video-downloader
+
+> Curated from ComposioHQ awesome-claude-skills.
+
+## What it does
+
+Download videos from YouTube and other platforms for offline viewing, editing, or archival with support for various formats and quality options.
+
+## Source
+
+- Upstream: https://github.com/ComposioHQ/awesome-claude-skills/tree/master/video-downloader
+- Category: `video-generation`
+
+## How to use
+
+This catalogue entry advertises the skill in OpenDesign so the agent
+discovers it during planning. To run the full upstream workflow with
+its original assets, scripts, and references, install the upstream
+bundle into your active agent's skills directory:
+
+```bash
+# Inspect the upstream README for exact paths
+open https://github.com/ComposioHQ/awesome-claude-skills/tree/master/video-downloader
+```
+
+Then ask the agent to invoke this skill by name (`video-downloader`) or with
+one of the trigger phrases listed in this skill's frontmatter.

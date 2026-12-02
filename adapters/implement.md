@@ -1,15 +1,17 @@
 # OMNI Capability Adapter: implement
-> Origin: core_skills (~\.gemini\config\skills\implement\SKILL.md)
-> Ingested: 2026-11-10 09:34:13
-> Classification: DISTINCT_CAPABILITY (Related: ponytail-help, Sim: 6%)
-> Categories: Testing & Quality Assurance, Frontend & Human Design, Workflow & Planning
+> Ingested from: https://github.com/mattpocock/skills
+> Timestamp: 2026-12-01 09:00:56
+> Classification: EXACT_REVISION (Similarity: 100% with implement)
+> Categories: Testing & Quality Assurance, Frontend & Human Design
 
 Implement the work described by the user in the spec or tickets.
 
-Use /tdd where possible, at pre-agreed seams.
+If the user passes a ticket reference, fetch it from the issue tracker and state its title before starting. If the reference is ambiguous, ask.
+
+Call the Skill tool with "tdd" where possible, at pre-agreed seams.
 
 Run typechecking regularly, single test files regularly, and the full test suite once at the end.
 
-Once done, use /code-review to review the work.
+Once done, commit your work to the current branch.
 
-Commit your work to the current branch.
+Then call the Skill tool with "code-review" to review the work. Commit any fixes on top.

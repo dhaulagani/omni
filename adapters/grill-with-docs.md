@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: grill-with-docs
-> Origin: core_skills (~\.gemini\config\skills\grill-with-docs\SKILL.md)
-> Ingested: 2026-11-10 09:34:13
-> Classification: SIMILAR_EXTENSION (Related: grill-me, Sim: 55%)
+> Ingested from: https://github.com/mattpocock/skills
+> Timestamp: 2026-12-01 09:00:56
+> Classification: EXACT_REVISION (Similarity: 100% with grill-with-docs)
 > Categories: General Engineering
 
 Call the Skill tool twice, for "grilling" and "domain-modeling".

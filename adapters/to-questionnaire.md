@@ -1,8 +1,8 @@
 # OMNI Capability Adapter: to-questionnaire
-> Origin: core_skills (~\.gemini\config\skills\to-questionnaire\SKILL.md)
-> Ingested: 2026-11-10 09:34:14
-> Classification: DISTINCT_CAPABILITY (Related: ponytail-audit, Sim: 7%)
-> Categories: Reverse Engineering & Inspection, Workflow & Planning
+> Ingested from: https://github.com/mattpocock/skills
+> Timestamp: 2026-12-01 09:00:56
+> Classification: EXACT_REVISION (Similarity: 100% with to-questionnaire)
+> Categories: General Engineering
 
 Turn something the user can't answer alone into a **questionnaire**: a Markdown document they hand to one person to fill in async, or fill out together over a meeting. The recipient holds knowledge the user lacks; the questionnaire pulls it out of them.
 

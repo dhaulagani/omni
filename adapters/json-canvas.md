@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: json-canvas
 > Ingested from: https://github.com/kepano/obsidian-skills
-> Timestamp: 2026-11-12 09:09:06
+> Timestamp: 2026-11-27 09:00:37
 > Classification: EXACT_REVISION (Similarity: 100% with json-canvas)
 > Categories: Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence
 

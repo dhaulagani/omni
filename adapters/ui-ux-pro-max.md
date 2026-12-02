@@ -1,0 +1,48 @@
+# OMNI Capability Adapter: ui-ux-pro-max
+> Ingested from: https://github.com/nexu-io/open-design
+> Timestamp: 2026-12-02 09:02:58
+> Classification: EXACT_REVISION (Similarity: 100% with ui-ux-pro-max)
+> Categories: Frontend & Human Design, Memory & Knowledge Continuity, Reverse Engineering & Inspection
+
+# ui-ux-pro-max
+
+> Curated from @nextlevelbuilder.
+
+## What it does
+
+Catalog-only UI/UX Pro Max entry. The full upstream templates, data, and search workflow are not bundled in OpenDesign.
+
+## Current OpenDesign scope
+
+OpenDesign currently ships this entry as discovery metadata only. If this `SKILL.md`
+is the only file under `skills/ui-ux-pro-max/`, the upstream UI/UX Pro Max
+workflow is not available locally.
+
+The full upstream workflow expects additional assets such as the searchable
+`data` CSVs, the `scripts/search.py` helper, reference material, templates, and
+related upstream skill instructions. Without those files, do not tell users that
+the full UI/UX Pro Max pattern library or template search is active.
+
+## Source
+
+- Upstream: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+- Category: `design-systems`
+
+## How to use
+
+This catalogue entry advertises the skill in OpenDesign so the agent
+discovers it during planning. To run the full upstream workflow with
+its original assets, scripts, and references, install the upstream
+bundle into your active agent's skills directory:
+
+```bash
+# Inspect the upstream README for exact paths
+open https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+```
+
+Then ask the agent to invoke this skill by name (`ui-ux-pro-max`) or with
+one of the trigger phrases listed in this skill's frontmatter.
+
+If those upstream files are not installed, explain that OpenDesign only has the
+catalog entry for this skill and ask whether to continue with OpenDesign's
+default design-system guidance instead.

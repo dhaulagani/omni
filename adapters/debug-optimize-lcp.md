@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: debug-optimize-lcp
 > Ingested from: https://github.com/ChromeDevTools/chrome-devtools-mcp
-> Timestamp: 2026-11-12 09:08:59
+> Timestamp: 2026-12-02 09:00:15
 > Classification: EXACT_REVISION (Similarity: 100% with debug-optimize-lcp)
 > Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, AST & Code Intelligence, Reverse Engineering & Inspection
 

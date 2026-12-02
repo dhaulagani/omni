@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: obsidian-cli
 > Ingested from: https://github.com/kepano/obsidian-skills
-> Timestamp: 2026-11-12 09:09:07
+> Timestamp: 2026-11-27 09:00:37
 > Classification: EXACT_REVISION (Similarity: 100% with obsidian-cli)
 > Categories: Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence, Reverse Engineering & Inspection
 

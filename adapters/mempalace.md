@@ -1,115 +1,147 @@
 # OMNI Capability Adapter: mempalace
-> Origin: plugin:mempalace (~\.gemini\config\plugins\mempalace\skills\mempalace\SKILL.md)
-> Ingested: 2026-11-10 09:34:14
-> Classification: DISTINCT_CAPABILITY (Related: ctx-search, Sim: 8%)
-> Categories: Code Minimization & Pragmatism, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence, Reverse Engineering & Inspection, Workflow & Planning, Web Intelligence & Media
+> Ingested from: https://github.com/MemPalace/mempalace
+> Timestamp: 2026-12-02 09:01:07
+> Classification: EXACT_REVISION (Similarity: 100% with mempalace)
+> Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence, Reverse Engineering & Inspection
 
-# MemPalace
+# MemPalace Setup
 
-A searchable memory palace for AI — mine projects and conversations, then search them semantically. Verbatim storage, local-first, zero external API by default.
+A guided, skill-first setup for a searchable memory palace. The user may have
+installed this skill with `npx skills add` before the MemPalace Python package
+or MCP server exists; that is the normal bootstrap path.
 
-## Prerequisites
+## Setup protocol
 
-Ensure `mempalace` is installed:
+### 1. Inspect before changing anything
+
+- Detect the OS and current agent harness.
+- Run `mempalace --version`, `uv --version`, and an appropriate Python version
+  check. Do not assume that an installed Python package is reachable on PATH.
+- Check for an existing palace and MCP registration. Never reinitialize or
+  rebuild an existing palace just to make setup simpler.
+
+### 2. Install the CLI when necessary
+
+Prefer an isolated `uv` tool installation:
 
 ```bash
-mempalace --version
+uv tool install mempalace
 ```
 
-If not installed (uv recommended):
+If `uv` is unavailable, use the PATH-visible Python installation:
 
 ```bash
-uv tool install mempalace   # or: pip install mempalace
+python -m pip install mempalace
 ```
 
-## Dynamic, version-correct instructions
+After installation, run `mempalace --version`. If it still is not reachable,
+fix PATH or use the matching `uv tool run` invocation before continuing.
 
-MemPalace exposes operation-specific instructions through the CLI so this skill stays accurate as MemPalace evolves. To get instructions for any operation:
+### 3. Choose the topology with the user
+
+Ask which outcome they want unless it is already clear:
+
+1. **private local palace** — one machine, local stdio MCP;
+2. **shared-brain hub** — this machine owns the palace and serves the fleet;
+3. **client joining an existing hub** — this machine connects to a hub owned
+   elsewhere.
+
+Also ask which project or conversation corpus should be initialized, offering
+the current working directory as the default. A shared-brain client does not
+initialize a second copy of the owner's palace.
+
+### 4. Run version-correct initialization
+
+MemPalace provides dynamic, version-correct instructions via the CLI. To get instructions for any operation:
 
 ```bash
 mempalace instructions <command>
 ```
 
-Always prefer the CLI output over what is written here when the two disagree — the CLI is the single source of truth for the installed version.
+Where `<command>` is one of: `help`, `init`, `mine`, `search`, `status`.
 
-## Common operations
+Run the appropriate instructions command, then follow the returned instructions step by step.
 
-These are the six operations users ask for most often. Each one wraps a single MemPalace CLI subcommand. The `mempalace instructions <name>` form returns the full, version-correct guidance.
+For a new local palace or hub, follow `mempalace instructions init`, configure
+the selected corpus, then verify with `mempalace status`. For a client, skip
+local initialization and obtain the hub URL and bearer token from the user.
 
-### `help` — discover what MemPalace can do
+### 5. Configure MCP
 
-```bash
-mempalace instructions help
-```
-
-Use when the user is new, unsure what's possible, or asks "what can you do".
-
-### `init` — first-run setup of the palace
+For local stdio integrations, use the command printed by `mempalace mcp`.
+Typical registrations are:
 
 ```bash
-mempalace instructions init
+claude mcp add mempalace -- mempalace-mcp
+codex mcp add mempalace -- mempalace-mcp
 ```
 
-Use when the user has just installed MemPalace, no palace exists yet, or the user explicitly asks to set up / configure / re-initialize their palace.
+For a shared-brain hub, guide the user through `mempalace serve` and the
+[official shared-brain guide](https://mempalaceofficial.com/guide/shared-brain.html). Do not expose a non-loopback server without
+authentication. For a client joining an existing hub, configure the harness's
+HTTP MCP transport with the supplied bearer token; never print or store that
+token in project instructions, drawers, or logstream events.
 
-### `mine` — ingest a project or conversation directory
+Restart or reconnect the harness when required, then verify that the live MCP
+tool list includes MemPalace tools. Package installation alone is not proof
+that MCP is connected.
 
-```bash
-mempalace instructions mine
-```
+### 6. Configure shared-brain identity and coordination
 
-Use when the user wants to fold a project's files into their palace, or to ingest exported conversation transcripts into the palace as searchable memory.
+When shared-brain mode is selected:
 
-### `search` — find verbatim memories by semantic query
+- Agree on a stable `host:harness:project` identity: lowercase host label
+  (machine), harness family (`claude`, `codex`, `grok`, `antigravity`, …),
+  and the current workspace as project. Two windows in the same project
+  are one actor.
+- Render the canonical rules with:
 
-```bash
-mempalace instructions search
-```
+  ```bash
+  mempalace rules --host <host> --harness <harness> --project <example>
+  ```
 
-Use when the user wants to recall something from the past, find a previous decision, or rediscover code/notes/conversations they already wrote.
+  Default `--mcp full` matches the 47-tool `mempalace-mcp` server this
+  skill registers. If the user opted into `mempalace-light-mcp`, re-render
+  with `--mcp light` instead. Replace an existing
+  `<!-- mempalace-shared-brain -->` block instead of appending a duplicate.
+- Install the rendered marker-delimited block in the harness's durable agent
+  instructions (Claude `~/.claude/CLAUDE.md`, Codex `~/.codex/AGENTS.md`,
+  Grok `~/.grok/AGENTS.md`, Antigravity `~/.gemini/config/GEMINI.md`).
+- Check coordination access with a read-only `mempalace logstream list` or the
+  equivalent MCP event-list call.
+- Interactive sessions are declared-idle: they sweep the inbox on collab /
+  before long tasks and do **not** arm a watcher at session start. Arm
+  `mempalace logstream watch --agent <host>:<harness>:<project>` (the CLI
+  defaults a sanitized `--state-file`) only when the user asked to listen,
+  the agent claimed a task, or it delegated. A remote-only MCP client must
+  instead loop on `mempalace_event_wait`, preserving the last event id as
+  `since_event_id`; never point it at a local SQLite watcher. Explain any
+  permission allowlisting needed. If it cannot maintain either loop, record
+  that the agent is turn-based and must sweep its MCP inbox with
+  `mempalace_event_list` on wake-up.
 
-### `status` — what's in the palace right now
+Do not post a test event without telling the user: logstream events are
+immutable. If the user approves a smoke event, address it narrowly and close
+the loop with an acknowledgement.
 
-```bash
-mempalace instructions status
-```
+### 7. Report readiness
 
-Use when the user asks "what's in my palace", "how big is my palace", or wants a summary of wings, rooms, and drawer counts.
+Summarize the installed version, palace location or hub URL (without secrets),
+MCP connection, stable agent identity, watcher mode, and the first safe next
+action. For active delegation, hand off to the `mempalace-task` skill.
 
-### `audit` — how well organized the palace is, plus a repair session
-
-```bash
-mempalace instructions audit
-```
-
-Use when the user asks how well organized or "messy" the palace is, why a scoped search or wake-up misses things, or wants to clean up wings, rooms, tunnels, hallways, or the knowledge graph. Read-only until the user decides each repair.
-
-## MCP tools (preferred over CLI)
-
-Inside Antigravity, the MemPalace MCP server registers a rich set of tools. Use these instead of shelling out to the CLI for live operations (search, diary writes, drawer adds, knowledge graph queries, palace status). The MCP tools always reflect the current palace state without spawning a subprocess.
-
-The MCP server is auto-registered when this plugin is installed at `~/.gemini/config/plugins/mempalace/`. If the server does not appear in Antigravity's MCP store, run `mempalace-mcp --version` to verify the binary is on PATH, then restart Antigravity.
-
-## Design principles (verbatim from the project)
-
-- **Verbatim always** — never summarize, paraphrase, or lossy-compress user data.
-- **Local-first, zero external API by default** — extraction, embedding, and LLM-assisted refinement happen on the user's machine.
-- **Privacy by architecture** — the system never calls out to external services for core operations.
-- **Performance budgets** — hooks under 500ms; startup injection under 100ms.
-- **Background everything** — filing, indexing, and timestamps happen via hooks in the background; zero tokens spent on bookkeeping in the chat window.
-
-If a request would violate any of these principles, refuse and explain — even if it would be technically convenient.
-
-## Release awareness
-
-Release checks are opt-in. Ask before enabling weekly checks with
-`mempalace update configure --enable --installer uv-tool` (or `pipx` / `pip`,
-matching the installation); the default is disabled. Enabling checks
-contacts PyPI but sends no palace content, identity, or telemetry. When
-`mempalace_status` reports an available release, distinguish `updates.server`
-from a local proxy's `updates.client`. Use the local update plan only for the
-client scope; a remote server update must be planned and authorized on the hub
-host by its operator. Never install an update without explicit user authorization.
+Ask whether the user wants weekly stable-release checks. The default is no.
+Explain that enabling them contacts PyPI but sends no palace content, identity,
+or telemetry. When enabling, record the installer actually used with
+`mempalace update configure --enable --installer uv-tool` (or `pipx` / `pip`);
+use `--disable` to opt out. Checks never install anything. In
+`mempalace_status`, treat `updates.server` as the palace-serving runtime and
+`updates.client` (when present) as the local proxy runtime; do not conflate
+their versions or installers. For a client update, use the local `mempalace
+update plan`. A remote server update is informational on the client: surface it
+naturally and ask the hub operator to prepare and authorize the plan on the
+palace-serving machine. Never use a client-generated plan to upgrade the
+server, and never execute any plan without explicit approval.
 
 ## Palace health: audit and repair session
 
@@ -127,7 +159,27 @@ scores and findings, then walk the user through repairs **one structured
 question at a time** with a recommended option first: merging wings and
 rooms spelled two ways, folding stub wings, deleting tunnels on generic
 tokens and self-link hallways, agreeing a knowledge-graph predicate
-vocabulary, and deciding how to handle generic-room concentration on the
-next mine. Moves over deletions, numbers before actions, verbatim content
+vocabulary, and giving flat wings a closed room set with
+`mempalace rooms propose` / `apply`. Moves over deletions, numbers before actions, verbatim content
 always. Re-run the audit at the end and write a diary entry with the
 before and after scores and every decision made.
+
+## Recalling past work
+
+This skill covers setup, mining, and status. For questions about past
+work, prior decisions, or people that may already be filed in the
+palace, prefer the **`mempalace-recall`** skill — it enforces
+search-before-answer so the agent reads the palace instead of guessing.
+
+## Cursor-specific notes
+
+- The Cursor plugin auto-registers `mempalace-mcp`; a standalone `npx skills
+  add` installation does not. Always verify the live tool list.
+- For automatic background saving every N agent turns plus session-start memory recall, also install the Cursor hooks separately by running `hooks/cursor/install.sh --scope user` from a cloned MemPalace repo. See the [Cursor hooks guide](https://mempalaceofficial.com/guide/cursor-hooks.html) for the full walkthrough.
+- The recommended `agent_name` when calling `mempalace_diary_write` from a Cursor session is `cursor-ide` (matches the precedent of `claude-code` and `codex`).
+
+## Canonical references
+
+- [Shared brain](https://mempalaceofficial.com/guide/shared-brain.html)
+- [Coordination protocol](https://github.com/MemPalace/mempalace/blob/main/integrations/shared/coordination-protocol.md)
+- [Recall protocol](https://github.com/MemPalace/mempalace/blob/main/integrations/shared/recall-protocol.md)

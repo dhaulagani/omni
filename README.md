@@ -133,6 +133,9 @@ OMNI stands on the shoulders of open-source engineering workflows and agent skil
 | [edsmashd/sandbagging-audit-skill](https://github.com/edsmashd/sandbagging-audit-skill) | Edward Ashdown (@Ashyedra) | Sandbagging & hidden-downgrade codebase audit (`SA01`–`SA20`) + stdlib scanners | 1 |
 | [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | Dead Internet Studios | End-to-end prototyping, multi-model judge, grind/bakeoff workflows & `unslop-text` | 15 |
 | [juliusbrussee/caveman](https://github.com/juliusbrussee/caveman) | Julius Brussee | Token-compressed caveman/ultracave/megacave voice, `cavecrew`, `caveman-compress` & lean workflows | 22 |
+| [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | Erkam Yaman (erkamyaman) | Record-and-replay verified full application porting to Rust | 1 |
+| [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | EL4CTEO | Hotspot-targeted 5% Rust porting with replay & performance verification | 1 |
+| [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything) | Erkam Yaman (erkamyaman) | Native Rust security scanner for code vulnerabilities, secrets, configs & AI agent setups | 1 |
 | Android CLI Plugin | Android Developer Tools Team | Android CLI, Compose Preview, Device Hub integrations | 3 |
 
 ---

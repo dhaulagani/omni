@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: antislop-layoutmobile
 > Ingested from: https://github.com/miqdadbadjuber/anti-slop
-> Timestamp: 2026-11-30 09:00:30
+> Timestamp: 2026-12-07 09:01:58
 > Classification: EXACT_REVISION (Similarity: 100% with antislop-layoutmobile)
 > Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, AST & Code Intelligence
 

@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: investigate-first
 > Ingested from: https://github.com/juliusbrussee/caveman
-> Timestamp: 2026-12-02 22:34:36
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 10% with caveman-optimize)
+> Timestamp: 2026-12-06 09:29:25
+> Classification: EXACT_REVISION (Similarity: 100% with investigate-first)
 > Categories: Debugging & Root Cause
 
 # Investigate first

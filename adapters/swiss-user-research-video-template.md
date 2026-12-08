@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: swiss-user-research-video-template
 > Ingested from: https://github.com/nexu-io/open-design
-> Timestamp: 2026-12-02 09:02:57
+> Timestamp: 2026-12-06 09:32:04
 > Classification: EXACT_REVISION (Similarity: 100% with swiss-user-research-video-template)
 > Categories: Frontend & Human Design
 

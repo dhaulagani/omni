@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: contact-widget
 > Ingested from: https://github.com/nexu-io/open-design
-> Timestamp: 2026-12-02 09:02:50
+> Timestamp: 2026-12-06 09:31:58
 > Classification: EXACT_REVISION (Similarity: 100% with contact-widget)
 > Categories: Code Minimization & Pragmatism, Debugging & Root Cause, Frontend & Human Design
 

@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: search
 > Ingested from: https://github.com/MemPalace/mempalace
-> Timestamp: 2026-12-02 09:01:07
+> Timestamp: 2026-12-07 09:01:50
 > Classification: EXACT_REVISION (Similarity: 100% with search)
 > Categories: Memory & Knowledge Continuity
 

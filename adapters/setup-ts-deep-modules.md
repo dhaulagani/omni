@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: setup-ts-deep-modules
 > Ingested from: https://github.com/mattpocock/skills
-> Timestamp: 2026-12-01 09:00:56
+> Timestamp: 2026-12-08 09:03:19
 > Classification: EXACT_REVISION (Similarity: 100% with setup-ts-deep-modules)
 > Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design
 
@@ -84,7 +84,7 @@ This is the completion criterion for the whole skill: a config that doesn't fail
 2. Temporarily add a deep import to `tests/example.test.ts` (e.g. `import { thing } from "../lib/impl"`). Run `lint:boundaries` again; it must **fail** with `tests-through-entrypoints`.
 3. Revert the deep import. Run once more, and it must **pass**.
 
-**Done when:** you have observed a pass, then a fail on the deep import, then a pass again. If step 2 does not fail, the rules are not wired correctly, so fix before finishing.
+**Done when:** you have observed a pass, then a fail on the deep import, then a pass again. If step 2 does not fail, the rules are not wired correctly, so fix before finishing. If the run reports 0 modules cruised, dependency-cruiser can't parse the project's TypeScript version: `npx depcruise --info` shows the supported range.
 
 ### 7. Document the convention
 

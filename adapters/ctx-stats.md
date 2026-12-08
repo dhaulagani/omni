@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: ctx-stats
 > Ingested from: https://github.com/mksglu/context-mode
-> Timestamp: 2026-12-02 09:01:15
+> Timestamp: 2026-12-08 09:03:29
 > Classification: EXACT_REVISION (Similarity: 100% with ctx-stats)
 > Categories: General Engineering
 

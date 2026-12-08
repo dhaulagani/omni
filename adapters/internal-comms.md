@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: internal-comms
 > Ingested from: https://github.com/anthropics/skills
-> Timestamp: 2026-12-02 09:00:11
+> Timestamp: 2026-12-08 09:00:55
 > Classification: EXACT_REVISION (Similarity: 100% with internal-comms)
 > Categories: Frontend & Human Design
 

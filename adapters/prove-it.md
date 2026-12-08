@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: prove-it
 > Ingested from: https://github.com/DeadInternetStudios/100x-engineer-skill
-> Timestamp: 2026-12-02 22:34:20
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 7% with implement)
+> Timestamp: 2026-12-08 09:01:12
+> Classification: EXACT_REVISION (Similarity: 100% with prove-it)
 > Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence
 
 # Prove it

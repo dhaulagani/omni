@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: webapp-testing
 > Ingested from: https://github.com/anthropics/skills
-> Timestamp: 2026-12-02 09:00:11
+> Timestamp: 2026-12-08 09:00:56
 > Classification: EXACT_REVISION (Similarity: 100% with webapp-testing)
 > Categories: Testing & Quality Assurance, Frontend & Human Design, Memory & Knowledge Continuity, Reverse Engineering & Inspection
 

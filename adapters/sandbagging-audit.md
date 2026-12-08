@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: sandbagging-audit
 > Ingested from: https://github.com/edsmashd/sandbagging-audit-skill
-> Timestamp: 2026-12-02 22:26:43
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 7% with verification-before-completion)
+> Timestamp: 2026-12-06 09:28:03
+> Classification: EXACT_REVISION (Similarity: 100% with sandbagging-audit)
 > Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence, Reverse Engineering & Inspection
 
 # Sandbagging and hidden-downgrade audit

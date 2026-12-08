@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: 8-bit-orbit-video-template
 > Ingested from: https://github.com/nexu-io/open-design
-> Timestamp: 2026-12-02 09:02:56
+> Timestamp: 2026-12-06 09:32:03
 > Classification: EXACT_REVISION (Similarity: 100% with 8-bit-orbit-video-template)
 > Categories: Code Minimization & Pragmatism, Frontend & Human Design
 

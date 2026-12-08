@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: html-ppt-zhangzara-retro-zine
 > Ingested from: https://github.com/nexu-io/open-design
-> Timestamp: 2026-12-02 09:02:53
+> Timestamp: 2026-12-06 09:32:02
 > Classification: EXACT_REVISION (Similarity: 100% with html-ppt-zhangzara-retro-zine)
 > Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Frontend & Human Design, AST & Code Intelligence, Reverse Engineering & Inspection
 

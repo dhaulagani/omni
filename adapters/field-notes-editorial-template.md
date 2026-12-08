@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: field-notes-editorial-template
 > Ingested from: https://github.com/nexu-io/open-design
-> Timestamp: 2026-12-02 09:02:57
+> Timestamp: 2026-12-06 09:32:03
 > Classification: EXACT_REVISION (Similarity: 100% with field-notes-editorial-template)
 > Categories: Code Minimization & Pragmatism, Frontend & Human Design, AST & Code Intelligence
 

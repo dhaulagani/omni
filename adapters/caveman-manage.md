@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: caveman-manage
 > Ingested from: https://github.com/juliusbrussee/caveman
-> Timestamp: 2026-12-02 22:34:36
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 6% with caveman-evidence-review)
+> Timestamp: 2026-12-06 09:29:25
+> Classification: EXACT_REVISION (Similarity: 100% with caveman-manage)
 > Categories: Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, Reverse Engineering & Inspection
 
 # Manage eval-gated experiments

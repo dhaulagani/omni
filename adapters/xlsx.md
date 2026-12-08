@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: xlsx
 > Ingested from: https://github.com/anthropics/skills
-> Timestamp: 2026-12-02 09:00:11
+> Timestamp: 2026-12-08 09:00:57
 > Classification: EXACT_REVISION (Similarity: 100% with xlsx)
 > Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design
 

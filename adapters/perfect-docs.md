@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: perfect-docs
 > Ingested from: https://github.com/mattpocock/skills
-> Timestamp: 2026-12-01 09:00:56
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 7% with research)
+> Timestamp: 2026-12-08 09:03:19
+> Classification: EXACT_REVISION (Similarity: 100% with perfect-docs)
 > Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Frontend & Human Design
 
 # Perfect Docs

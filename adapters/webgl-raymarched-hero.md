@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: webgl-raymarched-hero
 > Ingested from: https://github.com/nexu-io/open-design
-> Timestamp: 2026-12-02 09:02:56
+> Timestamp: 2026-12-06 09:32:02
 > Classification: EXACT_REVISION (Similarity: 100% with webgl-raymarched-hero)
 > Categories: Code Minimization & Pragmatism, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity
 

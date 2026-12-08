@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: scaffold-exercises
 > Ingested from: https://github.com/mattpocock/skills
-> Timestamp: 2026-12-01 09:00:56
+> Timestamp: 2026-12-08 09:03:19
 > Classification: EXACT_REVISION (Similarity: 100% with scaffold-exercises)
 > Categories: Code Minimization & Pragmatism, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence
 

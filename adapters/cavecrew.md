@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: cavecrew
 > Ingested from: https://github.com/juliusbrussee/caveman
-> Timestamp: 2026-12-02 22:34:36
+> Timestamp: 2026-12-06 09:29:24
 > Classification: EXACT_REVISION (Similarity: 100% with cavecrew)
 > Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Frontend & Human Design, AST & Code Intelligence
 

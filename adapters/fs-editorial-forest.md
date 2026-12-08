@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: fs-editorial-forest
 > Ingested from: https://github.com/nexu-io/open-design
-> Timestamp: 2026-12-02 09:02:53
+> Timestamp: 2026-12-06 09:32:01
 > Classification: EXACT_REVISION (Similarity: 100% with fs-editorial-forest)
 > Categories: Testing & Quality Assurance, Frontend & Human Design, AST & Code Intelligence
 

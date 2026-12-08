@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: rea-changelog-update
 > Ingested from: https://github.com/morluto/rea
-> Timestamp: 2026-12-02 09:01:46
+> Timestamp: 2026-12-08 09:04:21
 > Classification: EXACT_REVISION (Similarity: 100% with rea-changelog-update)
 > Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence, Reverse Engineering & Inspection
 

@@ -1,12 +1,12 @@
 # OMNI Capability Adapter: implement
 > Ingested from: https://github.com/mattpocock/skills
-> Timestamp: 2026-12-01 09:00:56
+> Timestamp: 2026-12-08 09:03:18
 > Classification: EXACT_REVISION (Similarity: 100% with implement)
 > Categories: Testing & Quality Assurance, Frontend & Human Design
 
 Implement the work described by the user in the spec or tickets.
 
-If the user passes a ticket reference, fetch it from the issue tracker and state its title before starting. If the reference is ambiguous, ask.
+If the user passes a ticket reference, fetch it (and its spec, if any) from the issue tracker and state its title before starting. If the reference is ambiguous, ask.
 
 Call the Skill tool with "tdd" where possible, at pre-agreed seams.
 

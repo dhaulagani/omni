@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: retro
 > Ingested from: https://github.com/mattpocock/skills
-> Timestamp: 2026-12-01 09:00:56
+> Timestamp: 2026-12-08 09:03:18
 > Classification: EXACT_REVISION (Similarity: 100% with retro)
 > Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence
 
@@ -8,7 +8,7 @@ The user has asked for a **retrospective**. You are suggesting improvements to t
 
 ## Steps
 
-1. Call the Skill tool with `writing-for-agents` for the writing style guide.
+1. Call the Skill tool with `writing-for-agents` for the style guide to steering files.
 
 2. Read the primary sources for the session the user specifies. This may mean searching through session logs on this machine. If the user doesn't specify a session, default to the current one.
 

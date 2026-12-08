@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: rea-tool-design
 > Ingested from: https://github.com/morluto/rea
-> Timestamp: 2026-12-02 09:01:46
+> Timestamp: 2026-12-08 09:04:22
 > Classification: EXACT_REVISION (Similarity: 100% with rea-tool-design)
 > Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Frontend & Human Design, Memory & Knowledge Continuity, Reverse Engineering & Inspection
 

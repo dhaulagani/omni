@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: research-decision-room
 > Ingested from: https://github.com/nexu-io/open-design
-> Timestamp: 2026-12-02 09:02:57
+> Timestamp: 2026-12-06 09:32:04
 > Classification: EXACT_REVISION (Similarity: 100% with research-decision-room)
 > Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Frontend & Human Design, AST & Code Intelligence
 

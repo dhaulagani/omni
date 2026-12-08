@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: safe-anything
 > Ingested from: https://github.com/erkamyaman/safe-anything
-> Timestamp: 2026-12-05 22:25:18
+> Timestamp: 2026-12-08 09:01:50
 > Classification: EXACT_REVISION (Similarity: 100% with safe-anything)
 > Categories: Testing & Quality Assurance, Debugging & Root Cause
 

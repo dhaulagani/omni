@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: 100x-grind
 > Ingested from: https://github.com/DeadInternetStudios/100x-engineer-skill
-> Timestamp: 2026-12-02 22:34:20
+> Timestamp: 2026-12-08 09:01:12
 > Classification: EXACT_REVISION (Similarity: 100% with 100x-grind)
 > Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence
 
@@ -40,4 +40,4 @@ Messages to the owner follow `100x ref voice`: the answer first, one idea per li
 
 ## Reply
 
-The output of `100x finish` is the final message. Put one line above it: "Green light after N rounds." or "Stopped after N rounds, <why>. <the one decision>." Point to `100x-report` for the gallery. No questions.
+The output of `100x finish` is the final message. Put one line above it: "Green light after N rounds." or "Stopped after N rounds, <why>. <the one decision>." Point to `100x-report` for the gallery. The output ends with the closing line, the mode, who worked and a light, and nothing goes after it. No questions.

@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: web-design-guidelines
 > Ingested from: https://github.com/nexu-io/open-design
-> Timestamp: 2026-12-02 09:02:58
+> Timestamp: 2026-12-06 09:32:05
 > Classification: EXACT_REVISION (Similarity: 100% with web-design-guidelines)
 > Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Frontend & Human Design
 

@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: inspect-in-devtools
 > Ingested from: https://github.com/ChromeDevTools/chrome-devtools-mcp
-> Timestamp: 2026-12-02 09:00:15
+> Timestamp: 2026-12-08 09:01:03
 > Classification: EXACT_REVISION (Similarity: 100% with inspect-in-devtools)
 > Categories: Debugging & Root Cause, Frontend & Human Design, AST & Code Intelligence, Reverse Engineering & Inspection
 
@@ -15,7 +15,6 @@ Use this skill to:
 ## Prerequisites
 
 - **Chrome version**: Chrome M159 or later.
-- **Required flag**: `--devtools-comments` in the MCP server config. Without it, `open_devtools`, `reveal_in_devtools`, `get_devtools_comments`, and `resolve_devtools_comment` are not available.
 - **Headed browser**: Chrome must not run in `--headless` mode.
 - **Page targeting**: All tools require a `pageId` from `list_pages` or `new_page`.
 

@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: create-image-campaign
 > Ingested from: https://github.com/nexu-io/open-design
-> Timestamp: 2026-12-02 09:02:53
+> Timestamp: 2026-12-06 09:32:01
 > Classification: EXACT_REVISION (Similarity: 100% with create-image-campaign)
 > Categories: Frontend & Human Design
 

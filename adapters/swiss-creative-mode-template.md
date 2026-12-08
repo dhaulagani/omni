@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: swiss-creative-mode-template
 > Ingested from: https://github.com/nexu-io/open-design
-> Timestamp: 2026-12-02 09:02:57
+> Timestamp: 2026-12-06 09:32:04
 > Classification: EXACT_REVISION (Similarity: 100% with swiss-creative-mode-template)
 > Categories: Code Minimization & Pragmatism, Debugging & Root Cause, Frontend & Human Design
 

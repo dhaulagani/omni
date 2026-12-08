@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: atelier-zero-image-generation-prompt-pack-mrrxpegw
 > Ingested from: https://github.com/nexu-io/open-design
-> Timestamp: 2026-12-02 09:02:52
+> Timestamp: 2026-12-06 09:32:00
 > Classification: EXACT_REVISION (Similarity: 100% with atelier-zero-image-generation-prompt-pack-mrrxpegw)
 > Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence
 

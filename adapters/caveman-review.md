@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: caveman-review
 > Ingested from: https://github.com/juliusbrussee/caveman
-> Timestamp: 2026-12-02 22:34:36
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 6% with ponytail-debt)
+> Timestamp: 2026-12-06 09:29:25
+> Classification: EXACT_REVISION (Similarity: 100% with caveman-review)
 > Categories: Code Minimization & Pragmatism, Debugging & Root Cause, Frontend & Human Design, AST & Code Intelligence
 
 Write code review comments terse and actionable. One line per finding. Location, problem, fix. No throat-clearing.

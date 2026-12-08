@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: cookie-debugging
 > Ingested from: https://github.com/ChromeDevTools/chrome-devtools-mcp
-> Timestamp: 2026-12-02 09:00:15
+> Timestamp: 2026-12-08 09:01:03
 > Classification: EXACT_REVISION (Similarity: 100% with cookie-debugging)
 > Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence, Reverse Engineering & Inspection
 

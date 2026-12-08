@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: antislop-pixel
 > Ingested from: https://github.com/miqdadbadjuber/anti-slop
-> Timestamp: 2026-11-30 09:00:30
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 10% with agent-browser)
+> Timestamp: 2026-12-07 09:01:58
+> Classification: EXACT_REVISION (Similarity: 100% with antislop-pixel)
 > Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence, Reverse Engineering & Inspection
 
 # antislop-pixel
@@ -17,6 +17,18 @@
 | **Screenshot** (1 or more PNG/JPG) | Inspect screenshots directly + optional lightweight `shots.py` (`PREFLIGHT: WARN` non-blocking) → build real HTML/CSS → visual + zoom verify (1-2 quick passes) | Inspect screenshots directly (optional `measure.py --json` + `spec.py`) → refined `design.md` |
 | **Screen Recording** (.mp4/.mov/.mkv) | `record.py` (**Step 0 Preflight** + adaptive scroll/state keyframes) → build scrolling HTML/CSS + motion → `gate.py --batch` | `record.py` + `measure.py` → `spec.py` (includes scroll & motion specs) |
 | **Live Link** (`https://...`) | `capture.py` (1×) → `freeze.py --states` (1×) → `gate.py --link` (max 3 passes/state) | `capture.py` → `spec.py` (exact computed CSS tokens & interactive diffs) |
+
+---
+
+## When to use it
+
+Use it to build a new page, a new section, or a foundation that does not touch existing components.
+
+Do not use it to redesign an existing site in place. A reference build replaces the component tree, so existing buttons, states, and user flows collide with it.
+
+- **Redesign route:** point it at the same reference, ask for `design.md`, confirm the measured direction with the user, then rebuild the existing page with that direction.
+- **No reference and no `DESIGN.md` or `design.md`:** stop. Do not invent a reference.
+- **With `antislop-ui`:** antislop-ui needs direction, and this skill supplies a measured one when the user provides a reference. It runs only when the user provides a reference and agrees to it. If the user declines, antislop-ui continues without it and labels the result a draft without direction under R-37.
 
 ---
 
@@ -109,7 +121,7 @@ After capturing (`capture.py`), extracting keyframes (`record.py`), or preparing
 ```bash
 python "<skill_dir>/scripts/spec.py" <target>/.antislop-pixel --out <target>/design.md
 ```
-Review `.antislop-pixel/spec_data.json` and refine `<target>/design.md` so every color token, contrast pair, font family, type scale row, radius, shadow, grid container, component pattern, state delta, and motion duration traces directly to measured evidence. Clean up any unverified guesses.
+`spec.py` emits a ready-to-use `:root` CSS custom properties block built strictly from measured evidence (omitting unmeasured categories rather than guessing), followed by the raw measurement tables. Review `.antislop-pixel/spec_data.json` and refine `<target>/design.md` so every color token, contrast pair, font family, type scale row, radius, shadow, grid container, component pattern, state delta, and motion duration traces directly to measured evidence. Clean up any unverified guesses.
 
 ---
 

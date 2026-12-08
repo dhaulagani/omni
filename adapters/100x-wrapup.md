@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: 100x-wrapup
 > Ingested from: https://github.com/DeadInternetStudios/100x-engineer-skill
-> Timestamp: 2026-12-02 22:34:20
+> Timestamp: 2026-12-08 09:01:12
 > Classification: EXACT_REVISION (Similarity: 100% with 100x-wrapup)
 > Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence
 
@@ -30,7 +30,7 @@ Messages to the owner follow `100x ref voice`: the answer first, one idea per li
 
 ## Reply
 
-Eight lines at most. Works or not first. The run command. What was cut. Known problems. No questions.
+Eight lines at most. Works or not first. The run command. What was cut. Known problems. Then the closing line that `100x finish` prints, which does not count against the eight, as the last line. No questions.
 
 ## Rules
 

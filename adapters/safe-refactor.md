@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: safe-refactor
 > Ingested from: https://github.com/juliusbrussee/caveman
-> Timestamp: 2026-12-02 22:34:36
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 11% with migration)
+> Timestamp: 2026-12-06 09:29:25
+> Classification: EXACT_REVISION (Similarity: 100% with safe-refactor)
 > Categories: Testing & Quality Assurance, Frontend & Human Design, AST & Code Intelligence
 
 # Safe refactor

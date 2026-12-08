@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: unslop-text
 > Ingested from: https://github.com/DeadInternetStudios/100x-engineer-skill
-> Timestamp: 2026-12-02 22:34:21
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 7% with agent-browser)
+> Timestamp: 2026-12-08 09:01:13
+> Classification: EXACT_REVISION (Similarity: 100% with unslop-text)
 > Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity
 
 # unslop-text

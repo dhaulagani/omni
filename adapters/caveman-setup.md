@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: caveman-setup
 > Ingested from: https://github.com/juliusbrussee/caveman
-> Timestamp: 2026-12-02 22:34:36
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 7% with research)
+> Timestamp: 2026-12-06 09:29:25
+> Classification: EXACT_REVISION (Similarity: 100% with caveman-setup)
 > Categories: Code Minimization & Pragmatism, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence
 
 You are wiring this repository through the Caveman gateway. Caveman is a

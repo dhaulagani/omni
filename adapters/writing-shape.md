@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: writing-shape
 > Ingested from: https://github.com/mattpocock/skills
-> Timestamp: 2026-12-01 09:00:56
+> Timestamp: 2026-12-08 09:03:19
 > Classification: EXACT_REVISION (Similarity: 100% with writing-shape)
 > Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Frontend & Human Design, AST & Code Intelligence
 

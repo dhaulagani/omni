@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: html-ppt-zhangzara-pin-and-paper
 > Ingested from: https://github.com/nexu-io/open-design
-> Timestamp: 2026-12-02 09:02:53
+> Timestamp: 2026-12-06 09:32:02
 > Classification: EXACT_REVISION (Similarity: 100% with html-ppt-zhangzara-pin-and-paper)
 > Categories: Code Minimization & Pragmatism, Frontend & Human Design, Reverse Engineering & Inspection
 

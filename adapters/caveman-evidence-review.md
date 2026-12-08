@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: caveman-evidence-review
 > Ingested from: https://github.com/juliusbrussee/caveman
-> Timestamp: 2026-12-02 22:34:36
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 6% with cli-hub-meta-skill)
+> Timestamp: 2026-12-06 09:29:24
+> Classification: EXACT_REVISION (Similarity: 100% with caveman-evidence-review)
 > Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, Reverse Engineering & Inspection
 
 # Review Caveman evidence

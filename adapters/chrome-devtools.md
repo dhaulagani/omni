@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: chrome-devtools
 > Ingested from: https://github.com/ChromeDevTools/chrome-devtools-mcp
-> Timestamp: 2026-12-02 09:00:15
+> Timestamp: 2026-12-08 09:01:03
 > Classification: EXACT_REVISION (Similarity: 100% with chrome-devtools)
 > Categories: Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence, Reverse Engineering & Inspection
 
@@ -34,7 +34,7 @@ Note: For `evaluate_script`, `pageId` is required when targeting pages. However,
 ### Tool selection
 
 - **Network mocks**: `mock_network` and `remove_network_mock` require `--categoryNetworkMocks` at server startup.
-- **Automation/interaction**: `take_snapshot` (text-based, faster, better for automation)
+- **Automation/interaction**: `take_snapshot` (text-based, faster, better for automation). Use `selector` when only a known component subtree is needed.
 - **Visual inspection**: `take_screenshot` (when user needs to see visual state)
 - **CSS & Styling inspection**: Use `get_css_styles` to inspect computed styles, matched rules, cascade, and CSS variables (pass `computedProperties` for unmatched defaults). Treat the output as authoritative.
 - **Additional details**: Use `evaluate_script` for runtime DOM/JS data not available via `get_css_styles` or `take_snapshot`.

@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: caveman-learn
 > Ingested from: https://github.com/juliusbrussee/caveman
-> Timestamp: 2026-12-02 22:34:36
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 7% with caveman-evidence-review)
+> Timestamp: 2026-12-06 09:29:24
+> Classification: EXACT_REVISION (Similarity: 100% with caveman-learn)
 > Categories: Code Minimization & Pragmatism, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence
 
 You are the Caveman Learn editing skill. The "caveman learn" command MEASURES where

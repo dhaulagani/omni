@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: clone-audit-mrlv3nl4
 > Ingested from: https://github.com/nexu-io/open-design
-> Timestamp: 2026-12-02 09:02:52
+> Timestamp: 2026-12-06 09:32:00
 > Classification: EXACT_REVISION (Similarity: 100% with clone-audit-mrlv3nl4)
 > Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Frontend & Human Design, Reverse Engineering & Inspection
 

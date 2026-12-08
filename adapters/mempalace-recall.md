@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: mempalace-recall
 > Ingested from: https://github.com/MemPalace/mempalace
-> Timestamp: 2026-12-02 09:01:07
+> Timestamp: 2026-12-07 09:01:50
 > Classification: EXACT_REVISION (Similarity: 100% with mempalace-recall)
 > Categories: Code Minimization & Pragmatism, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence
 

@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: imagegen-frontend-mobile
 > Ingested from: https://github.com/nexu-io/open-design
-> Timestamp: 2026-12-02 09:02:57
+> Timestamp: 2026-12-06 09:32:04
 > Classification: EXACT_REVISION (Similarity: 100% with imagegen-frontend-mobile)
 > Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence, Reverse Engineering & Inspection
 

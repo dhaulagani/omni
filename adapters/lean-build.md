@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: lean-build
 > Ingested from: https://github.com/juliusbrussee/caveman
-> Timestamp: 2026-12-02 22:34:36
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 7% with investigate-first)
+> Timestamp: 2026-12-06 09:29:25
+> Classification: EXACT_REVISION (Similarity: 100% with lean-build)
 > Categories: Debugging & Root Cause, Frontend & Human Design, AST & Code Intelligence
 
 # Lean build

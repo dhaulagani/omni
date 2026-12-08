@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: chrome-devtools-cli
 > Ingested from: https://github.com/ChromeDevTools/chrome-devtools-mcp
-> Timestamp: 2026-12-02 09:00:15
+> Timestamp: 2026-12-08 09:01:03
 > Classification: EXACT_REVISION (Similarity: 100% with chrome-devtools-cli)
 > Categories: Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence, Reverse Engineering & Inspection
 
@@ -15,6 +15,7 @@ Automate Chrome via `chrome-devtools <tool> [args] [flags]`. First-time setup: [
 - Required args are positional; optional args use `--flag`. Run `<tool> --help` for full options.
 - Output defaults to Markdown; pass `--output-format=json` for JSON.
 - Full filesystem access is on by default; pass `--allowUnrestrictedPaths=false` on `start` to restrict to OS temp dir.
+- Tool calls time out after 180 seconds; pass `--rpc-timeout=5m` (`s`, `m` or `h`) for longer calls. A tool's `--timeout` does not change this limit.
 
 ## Core Commands
 

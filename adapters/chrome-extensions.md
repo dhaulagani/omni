@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: chrome-extensions
 > Ingested from: https://github.com/GoogleChrome/modern-web-guidance
-> Timestamp: 2026-12-01 09:00:20
+> Timestamp: 2026-12-08 09:02:10
 > Classification: EXACT_REVISION (Similarity: 100% with chrome-extensions)
 > Categories: Code Minimization & Pragmatism, Debugging & Root Cause, Frontend & Human Design, AST & Code Intelligence
 

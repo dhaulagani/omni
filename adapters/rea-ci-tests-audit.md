@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: rea-ci-tests-audit
 > Ingested from: https://github.com/morluto/rea
-> Timestamp: 2026-12-02 09:01:46
+> Timestamp: 2026-12-08 09:04:22
 > Classification: EXACT_REVISION (Similarity: 100% with rea-ci-tests-audit)
 > Categories: Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence, Reverse Engineering & Inspection
 

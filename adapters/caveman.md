@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: caveman
 > Ingested from: https://github.com/juliusbrussee/caveman
-> Timestamp: 2026-12-02 22:34:36
+> Timestamp: 2026-12-06 09:29:24
 > Classification: EXACT_REVISION (Similarity: 100% with caveman)
 > Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Debugging & Root Cause, Memory & Knowledge Continuity, AST & Code Intelligence
 

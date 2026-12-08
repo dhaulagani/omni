@@ -1,8 +1,8 @@
 # OMNI Capability Adapter: anidoodle
-> Origin: core_skills (~\.gemini\config\skills\anidoodle\SKILL.md)
-> Ingested: 2026-11-10 09:34:13
-> Classification: DISTINCT_CAPABILITY (Related: ponytail, Sim: 3%)
-> Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence, Reverse Engineering & Inspection, Workflow & Planning, Web Intelligence & Media
+> Ingested from: https://github.com/alexgreensh/anidoodle
+> Timestamp: 2026-12-08 09:00:47
+> Classification: EXACT_REVISION (Similarity: 100% with anidoodle)
+> Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence, Reverse Engineering & Inspection
 
 # anidoodle
 
@@ -17,9 +17,9 @@ patience approving fragments. This skill carries the craft that prevents each of
 
 ## Start by asking, then build
 
-Read `references/workflows/start-here.md` and run its intake: one question at a time, only
+Read `../references/anidoodle/workflows/start-here.md` and run its intake: one question at a time, only
 what the request leaves open, your recommendation first. **What** are they making, in **which
-style** (show the gallery sheet, https://github.com/alexgreensh/anidoodle/blob/main/skills/anidoodle/assets/styles.jpg; the list is `references/styles/INDEX.md`)
+style** (show the gallery sheet, https://github.com/alexgreensh/anidoodle/blob/main/skills/anidoodle/assets/styles.jpg; the list is `../references/anidoodle/styles/INDEX.md`)
 or in 3D (one medium per film), what **shape** (1x1, 9x16, 16x9, 4x5 or any W x H), how **long**
 (any length; never cap it), what **sound** (silent, a music style and mood, narration), which
 **characters**. "You pick" means pick and say why in one line. Write the answers into a short brief before drawing.
@@ -28,51 +28,51 @@ or in 3D (one medium per film), what **shape** (1x1, 9x16, 16x9, 4x5 or any W x 
 
 | Making | Read |
 |---|---|
-| A still: hero, spot, cover, card, poster, a series | Still workflow below, `references/formats.md` |
-| A picture that draws itself (timelapse, making-of) | `references/workflows/drawing-process.md` |
-| A loop, sticker, animated logo, ambient header | Loop workflow below, `references/formats.md` |
-| A story film, any length | Film workflow below, `references/workflows/long-film.md` |
-| A 3D film or 3D motion graphics: extruded type, objects, puppets, a camera through space | `references/workflows/three-d.md` |
-| An explainer or infographic; a machine that comes apart to explain an idea, in any style | `references/workflows/explainer.md`, `references/workflows/machines.md` |
-| A launch or product video, or 2D motion graphics (their screenshots welcome) | `references/workflows/launch-video.md`; one world, one camera: `references/workflows/motion-film.md`; the kit: `references/workflows/launch-video-kit.md`; claims: `references/workflows/facts.md` |
-| A film in someone else's brand: their exact elements, logos, fonts, sponsors, an event program | `references/workflows/brand-film.md` (imported and signed off before the first board) |
-| Art for a site (hero by a headline, tiles, spots, share card) on its page colour and brand; or a web animation that reacts to the UI | `references/workflows/site-art.md`; `references/workflows/interactive.md` |
-| A drawing lesson, or "how do I draw this?" | `references/workflows/teach-drawing.md` |
-| A character kept identical in any style (woodcut to toy brick) | `references/workflows/character-consistency.md`, `references/anatomy.md` |
-| A style matched from their image | `references/workflows/adapt-a-style.md` |
-| A score or soundtrack; or a generated or licensed track cut to the film | `references/music/README.md`; `references/music/generated-tracks.md` |
-| Narration, a voice-over, word timing or subtitles | `references/workflows/narration.md` |
+| A still: hero, spot, cover, card, poster, a series | Still workflow below, `../references/anidoodle/formats.md` |
+| A picture that draws itself (timelapse, making-of) | `../references/anidoodle/workflows/drawing-process.md` |
+| A loop, sticker, animated logo, ambient header | Loop workflow below, `../references/anidoodle/formats.md` |
+| A story film, any length | Film workflow below, `../references/anidoodle/workflows/long-film.md` |
+| A 3D film or 3D motion graphics: extruded type, objects, puppets, a camera through space | `../references/anidoodle/workflows/three-d.md` |
+| An explainer or infographic; a machine that comes apart to explain an idea, in any style | `../references/anidoodle/workflows/explainer.md`, `../references/anidoodle/workflows/machines.md` |
+| A launch or product video, or 2D motion graphics (their screenshots welcome) | `../references/anidoodle/workflows/launch-video.md`; one world, one camera: `../references/anidoodle/workflows/motion-film.md`; the kit: `../references/anidoodle/workflows/launch-video-kit.md`; claims: `../references/anidoodle/workflows/facts.md` |
+| A film in someone else's brand: their exact elements, logos, fonts, sponsors, an event program | `../references/anidoodle/workflows/brand-film.md` (imported and signed off before the first board) |
+| Art for a site (hero by a headline, tiles, spots, share card) on its page colour and brand; or a web animation that reacts to the UI | `../references/anidoodle/workflows/site-art.md`; `../references/anidoodle/workflows/interactive.md` |
+| A drawing lesson, or "how do I draw this?" | `../references/anidoodle/workflows/teach-drawing.md` |
+| A character kept identical in any style (woodcut to toy brick) | `../references/anidoodle/workflows/character-consistency.md`, `../references/anidoodle/anatomy.md` |
+| A style matched from their image | `../references/anidoodle/workflows/adapt-a-style.md` |
+| A score or soundtrack; or a generated or licensed track cut to the film | `../references/anidoodle/music/README.md`; `../references/anidoodle/music/generated-tracks.md` |
+| Narration, a voice-over, word timing or subtitles | `../references/anidoodle/workflows/narration.md` |
 
-- Music: pick a style vocabulary (`references/music/styles/vocabularies.md`; deep dives `references/music/styles/music-box.md`, `references/music/styles/lofi-electronic.md`) and mood, sketch the tension arc and motif, compose your own harmony, motif and form (references/music/compose.md, craft in references/music/theory/), revise until node tools/music.mjs craft shows only findings you chose, then check must PASS before a human listens. Styles give sound, never notes.
+- Music: pick a style vocabulary (`../references/anidoodle/music/styles/vocabularies.md`; deep dives `../references/anidoodle/music/styles/music-box.md`, `../references/anidoodle/music/styles/lofi-electronic.md`) and mood, sketch the tension arc and motif, compose your own harmony, motif and form (../references/anidoodle/music/compose.md, craft in references/music/theory/), revise until node tools/music.mjs craft shows only findings you chose, then check must PASS before a human listens. Styles give sound, never notes.
 - Sound effects: references/music/sound-design.md. 14 layered, seeded effects cued by film frame (filmSfx); the score ducks, and every cue must be within 6 dB of it. Effects only on real direction changes, one riser + one impact per film. Under someone else's music, unpitched `tap` effects only.
-- Launch films: `launchTemplate.ts` renders a product's launch from data (prompts, plates or its own UI, a score composed for it, words, install lines) in every shape from one timeline; `launch.mjs new|ship`. Habits that save tokens: `references/working-method.md`.
+- Launch films: `launchTemplate.ts` renders a product's launch from data (prompts, plates or its own UI, a score composed for it, words, install lines) in every shape from one timeline; `launch.mjs new|ship`. Habits that save tokens: `../references/anidoodle/working-method.md`.
 
 ## The seven laws
 
 1. **Every piece has a point.** A still: one idea, one focal subject, one light. A film: one
-   transformation, one payoff, one token that returns. → `references/storytelling.md`
+   transformation, one payoff, one token that returns. → `../references/anidoodle/storytelling.md`
 2. **State the realism.** Name the anatomy, the view and the reference you opened, for animals,
-   objects and people alike. → `references/realism-and-craft.md`, `references/anatomy.md`
+   objects and people alike. → `../references/anidoodle/realism-and-craft.md`, `../references/anidoodle/anatomy.md`
 3. **A style is a way of making marks.** Change the medium, the edge and the order of the marks,
-   beyond the palette. → `references/styles.md`
+   beyond the palette. → `../references/anidoodle/styles.md`
 4. **Prove the look on ONE still, then build end to end.** After that, gates cost more than they
-   save. → `references/working-method.md`
+   save. → `../references/anidoodle/working-method.md`
 5. **The contract is absolute.** Pure in `(frame, env)` (and the input log, for interactive
    pieces), `rng(seed)` only, no clock, no `ctx.filter`. Nothing generated, with one exception the
    person opts into: narration, in the voice they chose, each take cached by hash and baked into
    the film. Images they bring may be embedded by hash; the sound pack is a separate, hash-pinned
-   download. → `references/determinism-and-contract.md`, `references/workflows/narration.md`
+   download. → `../references/anidoodle/determinism-and-contract.md`, `../references/anidoodle/workflows/narration.md`
 6. **Music gets a plan, never an adjective.** A style, a mood per section, the notes as data, then
-   measurements. You cannot hear it, so one human listens before it ships. → `references/music/`
+   measurements. You cannot hear it, so one human listens before it ships. → `../references/anidoodle/music/`
 7. **One directs, one builds, both write everything down.** When a session degrades, reset; the
-   files are the memory. → `references/working-method.md`
+   files are the memory. → `../references/anidoodle/working-method.md`
 
 ## Workflows
 
 **Still.** (1) Say the idea in one sentence; name the focal subject and the light. (2) Open real
 reference for anything that exists, and note which. (3) Pick the style and read its plate's
 header first. (4) Draw in that medium's order. (5) Render with `still.mjs` at full size, run the
-**detail pass** on crops (faces, hands, feet, joins; `references/craft-bar.md`), critique in writing. ✋ **One approval.** (6) Deliver every
+**detail pass** on crops (faces, hands, feet, joins; `../references/anidoodle/craft-bar.md`), critique in writing. ✋ **One approval.** (6) Deliver every
 size and shape asked for from the same source, and say `reproducible` was printed.
 
 **Loop.** As a still, plus: every motion is periodic over the loop, the subject never stops,
@@ -84,13 +84,13 @@ a beat is 60 x fps / bpm frames, the bpm from the brief's score; one cue table h
 runs at load. (3) **Real reference** for anything that exists. (4) **ONE look still**, the hardest
 frame, critiqued in writing. ✋ **Approval.** (5) **ONE 8-second music sample.** ✋ **Approval.**
 (6) **Build the whole film**; mechanical checks run continuously, and `ship.mjs` passes on the exact file before anyone sees a version. (7) **A fresh critic reviews, never you**
-(`references/workflows/review.md`): after the storyboard, each scene and the full render, a new subagent that saw none of the building returns ranked, timestamped problems and a verdict. Fix the biggest, a NEW critic rechecks; 3 rounds at most, logged in `ledger.md`.
+(`../references/anidoodle/workflows/review.md`): after the storyboard, each scene and the full render, a new subagent that saw none of the building returns ranked, timestamped problems and a verdict. Fix the biggest, a NEW critic rechecks; 3 rounds at most, logged in `ledger.md`.
 (8) ✋ **Final approval.** Say what you verified and what you cannot. Three approval gates at most. Approval is a budget; spend it where being wrong is expensive.
 
 ## The craft bar
 
 The test: would a proud human illustrator ship this, or is it mechanical shape-assembly? The
-full table of tells is `references/craft-bar.md` (3D tells: `references/workflows/three-d.md`).
+full table of tells is `../references/anidoodle/craft-bar.md` (3D tells: `../references/anidoodle/workflows/three-d.md`).
 The ones that sink most work: subjects built from ellipses, one style recoloured into another,
 things that fade in instead of being drawn, people with rubber joints, and a character drawn differently from shot to shot.
 
@@ -100,10 +100,10 @@ draws itself declares `kind: "drawing"` and is judged on a finer floor; a freeze
 ## The engine
 
 `engine/` is the portable art core plus the tooling. `engine/src/canvas-core` knows nothing
-about the DOM or any backend. `W`, `H`, `fps` and `durationFrames` come from the film's `meta`. Four backends, one art core → `references/backends-and-adapters.md`.
+about the DOM or any backend. `W`, `H`, `fps` and `durationFrames` come from the film's `meta`. Four backends, one art core → `../references/anidoodle/backends-and-adapters.md`.
 3D: `engine/src/three-core` renders three.js onto the same frame, so every tool below works on 3D films (three.js 0.170.0, hash-pinned, `engine/vendor/three/PROVENANCE.md`; type face `engine/assets/fonts/PROVENANCE.md`).
-Camera moves (pans, dollies, lens and dolly zooms, parallax, shake) and slow motion or freeze frames: `engine/src/canvas-core/camera.ts`, `engine/src/canvas-core/timeRemap.ts`, `references/camera.md`.
-Seams between scenes: `references/motion-grammar.md` (cuts that carry motion: `seams.ts`; `tools/deck.mjs deal` deals each film different moves; `deck.mjs find "<name>"` turns a move's everyday name into its card). `render.mjs --blur auto` renders with motion blur (subframes per frame
+Camera moves (pans, dollies, lens and dolly zooms, parallax, shake) and slow motion or freeze frames: `engine/src/canvas-core/camera.ts`, `engine/src/canvas-core/timeRemap.ts`, `../references/anidoodle/camera.md`.
+Seams between scenes: `../references/anidoodle/motion-grammar.md` (cuts that carry motion: `seams.ts`; `tools/deck.mjs deal` deals each film different moves; `deck.mjs find "<name>"` turns a move's everyday name into its card). `render.mjs --blur auto` renders with motion blur (subframes per frame
 from its measured on-screen speed, averaged in linear light, `--shutter 180`); the default path is untouched.
 
 ```bash
@@ -136,7 +136,7 @@ node <skill>/engine/tools/soundfetch.mjs get piano rooms  # on their yes (piano 
 
 ## Worked examples
 
-The style plates in `engine/src/canvas-core/` (a still and a film of each being drawn, recipe in the header and `references/styles/<id>.md`) and **MECHANICAL LEPIDOPTERA** in `example/`, a 47 s scored film (`scaffold.mjs ~/study --example`). **Study them. Do not copy them.** The craft bar is not satisfied by inheritance.
+The style plates in `engine/src/canvas-core/` (a still and a film of each being drawn, recipe in the header and `../references/anidoodle/styles/<id>.md`) and **MECHANICAL LEPIDOPTERA** in `example/`, a 47 s scored film (`scaffold.mjs ~/study --example`). **Study them. Do not copy them.** The craft bar is not satisfied by inheritance.
 
 ## Honest limits
 

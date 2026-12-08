@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: caveman-commit
 > Ingested from: https://github.com/juliusbrussee/caveman
-> Timestamp: 2026-12-02 22:34:36
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 7% with migrate-to-shoehorn)
+> Timestamp: 2026-12-06 09:29:24
+> Classification: EXACT_REVISION (Similarity: 100% with caveman-commit)
 > Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, AST & Code Intelligence
 
 Write commit messages terse and exact. Conventional Commits format. No fluff. Why over what.

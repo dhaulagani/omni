@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "last_updated": 1796750620,
+  "last_updated": 1796758136,
   "adapters": {
     "ponytail": {
       "source": "https://github.com/DietrichGebert/ponytail",
@@ -70646,6 +70646,50 @@
         "score",
         "skill",
         "venv"
+      ]
+    },
+    "icm-architect": {
+      "source": "https://github.com/RinDig/icm-architect",
+      "upstream_url": "https://github.com/RinDig/icm-architect",
+      "author": "RinDig",
+      "license": "MIT",
+      "last_checked": 1796758136,
+      "file": "adapters/icm-architect.md",
+      "description": "Design a process, idea or body of knowledge into an ICM (Interpretable Context Methodology) workspace, where folder structure is the agent architecture, or restructure an existing folder, repo or vault into one. Use for \"make this an ICM\", \"ICM this\", \"build me a workspace\", \"structure this for agents\", \"map this repo\", \"audit this folder\", \"what would a change hit\", a second brain, team brain or context map, or turning transcripts and research into material for lectures, scripts or docs.",
+      "absorbed_at": 1796758136,
+      "triggers": "",
+      "relation": "BRAND_NEW_CAPABILITY",
+      "categories": [
+        "AST & Code Intelligence",
+        "Memory & Knowledge Continuity",
+        "Code Minimization & Pragmatism"
+      ],
+      "tokens": [
+        "folder",
+        "one",
+        "context",
+        "check",
+        "files",
+        "icm",
+        "does",
+        "every",
+        "file",
+        "person",
+        "references",
+        "step",
+        "structure",
+        "workspace",
+        "agent",
+        "agents",
+        "inputs",
+        "model",
+        "never",
+        "nothing",
+        "plain",
+        "run",
+        "see",
+        "small",
+        "stable"
       ]
     }
   }

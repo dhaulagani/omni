@@ -1,0 +1,3 @@
+- insert:
+    - id: omni
+      name: 'dsh-plugin-omni'

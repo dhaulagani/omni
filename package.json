@@ -1,0 +1,35 @@
+{
+  "name": "dsh-plugin-omni",
+  "version": "2.1.0",
+  "description": "OMNI Unified Engineering Kernel — on-demand capability adapters, search, and retrieval bundle plugin for DeepSeek Harness (dsh).",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "registry.json",
+    "SKILL.md",
+    "adapters/"
+  ],
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "cordis",
+    "omni",
+    "agent-skills"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dhaulagani/omni.git"
+  },
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

@@ -59,6 +59,8 @@ OMNI dynamically ingests skills, references, and scripts from GitHub repositorie
   ```
 - **Cluster Synchronization:**
   Replicated across SSH nodes configured in `~/.gemini/config/omni-nodes.json` (or local `nodes.json`, see `nodes.example.json`).
+- **Built-in Browser Routing:**
+  When opening or interacting with live web pages in the host's **built-in browser tab** (internal webview pane), delegate directly to the built-in `browser` subagent via `invoke_subagent(TypeName="browser", Model="flash", ...)` and continue in the same tab via `send_message`. Do not substitute `chrome-devtools-mcp` (which targets a separate external Chrome window) unless external DevTools debugging is explicitly requested.
 - **GitHub Language Standard:**
   Always use **English** for all GitHub repositories (`README.md`, `ABSORPTION_HISTORY.md`, documentation, code comments, CLI output, and commit messages).
 

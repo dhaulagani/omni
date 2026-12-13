@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: writing-guidelines
 > Ingested from: https://github.com/nexu-io/open-design
-> Timestamp: 2026-12-06 09:32:05
+> Timestamp: 2026-12-12 09:05:23
 > Classification: EXACT_REVISION (Similarity: 100% with writing-guidelines)
 > Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Frontend & Human Design
 

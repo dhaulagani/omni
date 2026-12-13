@@ -1,8 +1,8 @@
 # OMNI Capability Adapter: writing-skills
-> Origin: plugin:superpowers (~\.gemini\config\plugins\superpowers\skills\writing-skills\SKILL.md)
-> Ingested: 2026-11-10 09:34:14
-> Classification: DISTINCT_CAPABILITY (Related: test-driven-development, Sim: 7%)
-> Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence, Reverse Engineering & Inspection, Workflow & Planning, Web Intelligence & Media
+> Ingested from: https://github.com/obra/superpowers
+> Timestamp: 2026-12-12 09:05:44
+> Classification: EXACT_REVISION (Similarity: 100% with writing-skills)
+> Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence
 
 # Writing Skills
 
@@ -10,7 +10,7 @@
 
 **Writing skills IS Test-Driven Development applied to process documentation.**
 
-**Personal skills live in your runtime's skills directory** (`~/.claude/skills/` on Claude Code) — see [codex-tools.md](../using-superpowers/references/codex-tools.md) or [gemini-tools.md](../using-superpowers/references/gemini-tools.md) for the path on those runtimes. Codex, Copilot CLI, and Gemini CLI all also recognize `~/.agents/skills/` as a cross-runtime alias.
+**Personal skills live in your runtime's skills directory** (`~/.claude/skills/` on Claude Code) — see [gemini-tools.md](../using-superpowers/references/gemini-tools.md) for the path on Gemini CLI. Codex, Copilot CLI, and Gemini CLI all also recognize `~/.agents/skills/` as a cross-runtime alias.
 
 You write test cases (pressure scenarios with subagents), watch them fail (baseline behavior), write the skill (documentation), watch tests pass (agents comply), and refactor (close loopholes).
 
@@ -99,14 +99,14 @@ workflow, because an agent that reads a workflow summary follows it instead
 of reading the skill.
 
 When you write or change a skill's frontmatter, name or description, or
-need to cut its size, read [references/discovery.md](references/discovery.md):
+need to cut its size, read [references/discovery.md](../references/writing-skills/discovery.md):
 the SKILL.md template, description and keyword guidance, naming, token
 budgets, and cross-referencing other skills.
 
 ## Flowcharts
 
 When you add or change a flowchart in a skill, read
-[references/flowcharts.md](references/flowcharts.md) first: when a flowchart
+[references/flowcharts.md](../references/writing-skills/flowcharts.md) first: when a flowchart
 earns its place, the graphviz conventions, and how to render one.
 
 ## Code Examples
@@ -266,7 +266,7 @@ Before writing guidance, classify the baseline failure. The form that bulletproo
 ## Bulletproofing Against Rationalization
 
 When the baseline failure is a discipline failure, read
-[references/bulletproofing.md](references/bulletproofing.md) before you write
+[references/bulletproofing.md](../references/writing-skills/bulletproofing.md) before you write
 the guidance: closing loopholes, the spirit-vs-letter line, the
 rationalization table, and the red-flags list.
 
@@ -305,7 +305,7 @@ Full pressure-scenario runs are the final gate, but they are slow and expensive 
 
 Micro-tests verify wording; they do not replace pressure scenarios for discipline skills.
 
-**Testing methodology:** See [references/testing-skills-with-subagents.md](references/testing-skills-with-subagents.md) for the complete testing methodology:
+**Testing methodology:** See [references/testing-skills-with-subagents.md](../references/writing-skills/testing-skills-with-subagents.md) for the complete testing methodology:
 - How to write pressure scenarios
 - Pressure types (time, sunk cost, authority, exhaustion)
 - Plugging holes systematically
@@ -355,8 +355,8 @@ Deploying untested skills = deploying untested code. It's a violation of quality
 - [ ] Identify patterns in rationalizations/failures
 
 **GREEN Phase - Write Minimal Skill:**
-- [ ] Name uses only letters, numbers, hyphens (no parentheses/special chars)
-- [ ] YAML frontmatter with required `name` and `description` fields (max 1024 chars; see [spec](https://agentskills.io/specification))
+- [ ] `name` uses only lowercase letters, digits, and hyphens (no leading, trailing, or doubled hyphens), matches the directory name, and is at most 64 chars
+- [ ] YAML frontmatter with required `name` and `description` fields (`description` max 1024 chars; see [spec](https://agentskills.io/specification))
 - [ ] Description starts with "Use when..." and includes specific triggers/symptoms
 - [ ] Description written in third person
 - [ ] Keywords throughout for search (errors, symptoms, tools)

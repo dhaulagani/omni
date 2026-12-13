@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: inspect-in-devtools
 > Ingested from: https://github.com/ChromeDevTools/chrome-devtools-mcp
-> Timestamp: 2026-12-08 09:01:03
+> Timestamp: 2026-12-12 09:00:28
 > Classification: EXACT_REVISION (Similarity: 100% with inspect-in-devtools)
 > Categories: Debugging & Root Cause, Frontend & Human Design, AST & Code Intelligence, Reverse Engineering & Inspection
 

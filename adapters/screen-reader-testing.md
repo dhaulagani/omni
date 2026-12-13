@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: screen-reader-testing
 > Ingested from: https://github.com/wshobson/agents
-> Timestamp: 2026-12-08 09:05:09
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 5% with oil-motion)
+> Timestamp: 2026-12-13 09:03:07
+> Classification: EXACT_REVISION (Similarity: 100% with screen-reader-testing)
 > Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence
 
 # Screen Reader Testing

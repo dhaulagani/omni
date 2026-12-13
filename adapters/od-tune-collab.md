@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: od-tune-collab
 > Ingested from: https://github.com/nexu-io/open-design
-> Timestamp: 2026-12-06 09:32:03
+> Timestamp: 2026-12-12 09:05:19
 > Classification: EXACT_REVISION (Similarity: 100% with od-tune-collab)
 > Categories: Testing & Quality Assurance, Frontend & Human Design
 

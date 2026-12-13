@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: trace-to-training-data
 > Ingested from: https://github.com/wshobson/agents
-> Timestamp: 2026-12-08 09:05:13
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 8% with dataset-curation)
+> Timestamp: 2026-12-13 09:03:09
+> Classification: EXACT_REVISION (Similarity: 100% with trace-to-training-data)
 > Categories: Code Minimization & Pragmatism, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity
 
 # Trace To Training Data

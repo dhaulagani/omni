@@ -1,8 +1,8 @@
 # OMNI Capability Adapter: diagnosing-superpowers
-> Origin: plugin:superpowers (~\.gemini\config\plugins\superpowers\skills\diagnosing-superpowers\SKILL.md)
-> Ingested: 2026-11-10 09:34:14
-> Classification: DISTINCT_CAPABILITY (Related: grilling, Sim: 8%)
-> Categories: Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence, Reverse Engineering & Inspection, Workflow & Planning, Web Intelligence & Media
+> Ingested from: https://github.com/obra/superpowers
+> Timestamp: 2026-12-12 09:05:44
+> Classification: EXACT_REVISION (Similarity: 100% with diagnosing-superpowers)
+> Categories: Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence
 
 # Diagnosing Superpowers
 
@@ -28,7 +28,7 @@ Create a todo per step. Steps 5–7 run only on their stated condition.
    too long" is a complaint, not a problem statement. Note whether the
    goal is a superpowers bug report.
 2. **Locate.** Resolve each session to verified absolute filesystem paths using
-   `references/session-discovery.md`. Confirm a past session by quoting its
+   `../references/diagnosing-superpowers/session-discovery.md`. Confirm a past session by quoting its
    first prompt and timestamp, and list every candidate you rejected with the
    reason, or "none". Enumerate subagent transcripts. Create
    `~/.superpowers/diagnosing-superpowers/<session-id>/`, tell your
@@ -47,12 +47,13 @@ Create a todo per step. Steps 5–7 run only on their stated condition.
    actually proves and preserve the supporting case; a symlink alias is not a
    redundant copy.
 5. **GitHub issues** — when report §7 says possible or likely, or your
-   partner asks. Search open and closed issues for the symptoms per
-   `references/github-issues.md`. Show matches and suggest adding the
-   report to the closest. If none match, fill `templates/issue.md`, write
-   it to the workspace, show the exact text, and create the issue only
-   after approval. `gh` cannot attach files; if a bundle exists, give
-   your partner its path to attach in the browser.
+   partner asks. Search open and closed issues per
+   `../references/diagnosing-superpowers/github-issues.md`; show matches and suggest commenting on
+   the closest, or fill `templates/issue.md`. Scrub any draft per
+   `../references/diagnosing-superpowers/redaction-policy.md` before writing it to the workspace,
+   show the exact text, and post only after approval. `gh` cannot attach
+   files; if a bundle exists, give your partner its path to attach in the
+   browser.
 6. **Export** — only when your partner asks for a bundle; never build one
    unprompted. If the intake goal was a bug report, say once that a
    scrubbed bundle is available on request, then wait. Ask the redaction
@@ -87,7 +88,7 @@ yourself in step 3 and which findings to lead with in the verdict.
 ## Hard rules
 
 - **Context safety.** One transcript line can be a megabyte. Follow
-  `references/context-safety.md` on every session file, every time.
+  `../references/diagnosing-superpowers/context-safety.md` on every session file, every time.
 - **Read-only.** Never modify, move, or delete a session file.
 - **Exact paths to subagents.** A subagent's "current session" is its
   own. Pass absolute paths and ids.

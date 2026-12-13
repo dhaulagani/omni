@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: dotnet-backend-patterns
 > Ingested from: https://github.com/wshobson/agents
-> Timestamp: 2026-12-08 09:05:11
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 12% with fastapi-templates)
+> Timestamp: 2026-12-13 09:03:08
+> Classification: EXACT_REVISION (Similarity: 100% with dotnet-backend-patterns)
 > Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence
 
 # .NET Backend Development Patterns

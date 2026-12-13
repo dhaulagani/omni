@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: go-concurrency-patterns
 > Ingested from: https://github.com/wshobson/agents
-> Timestamp: 2026-12-08 09:05:15
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 10% with billing-automation)
+> Timestamp: 2026-12-13 09:03:10
+> Classification: EXACT_REVISION (Similarity: 100% with go-concurrency-patterns)
 > Categories: Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity
 
 # Go Concurrency Patterns

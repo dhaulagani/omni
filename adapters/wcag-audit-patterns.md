@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: wcag-audit-patterns
 > Ingested from: https://github.com/wshobson/agents
-> Timestamp: 2026-12-08 09:05:10
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 6% with a11y-debugging)
+> Timestamp: 2026-12-13 09:03:07
+> Classification: EXACT_REVISION (Similarity: 100% with wcag-audit-patterns)
 > Categories: Testing & Quality Assurance, Frontend & Human Design, AST & Code Intelligence
 
 # WCAG Audit Patterns
@@ -57,6 +57,16 @@ Moderate:
 ├── Missing landmarks
 └── Improper heading hierarchy
 ```
+
+### 4. Commonly Missed Widget & Dynamic-Content Violations
+
+```
+├── ARIA widget state (aria-current, popup triggers, tabs, combobox, listbox groups)
+├── Live regions & dynamic content (toasts, appearing suggestions, badge counts)
+└── Structure & focus (heading markup, hidden-but-focusable, focus clipping, names)
+```
+
+Full checklist: `../references/wcag-audit-patterns/details.md` → "Widget, Live Region & Structure Checklist".
 
 ## Detailed patterns and worked examples
 

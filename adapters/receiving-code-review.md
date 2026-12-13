@@ -1,8 +1,8 @@
 # OMNI Capability Adapter: receiving-code-review
-> Origin: plugin:superpowers (~\.gemini\config\plugins\superpowers\skills\receiving-code-review\SKILL.md)
-> Ingested: 2026-11-10 09:34:14
-> Classification: DISTINCT_CAPABILITY (Related: dispatching-parallel-agents, Sim: 7%)
-> Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence, Reverse Engineering & Inspection, Workflow & Planning
+> Ingested from: https://github.com/obra/superpowers
+> Timestamp: 2026-12-12 09:05:44
+> Classification: EXACT_REVISION (Similarity: 100% with receiving-code-review)
+> Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence
 
 # Code Review Reception
 

@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: unslop-text
 > Ingested from: https://github.com/DeadInternetStudios/100x-engineer-skill
-> Timestamp: 2026-12-08 09:01:13
+> Timestamp: 2026-12-13 09:00:18
 > Classification: EXACT_REVISION (Similarity: 100% with unslop-text)
 > Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity
 

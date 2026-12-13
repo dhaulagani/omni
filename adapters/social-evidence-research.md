@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: social-evidence-research
 > Ingested from: https://github.com/wshobson/agents
-> Timestamp: 2026-12-08 09:05:11
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 7% with handoff)
+> Timestamp: 2026-12-13 09:03:08
+> Classification: EXACT_REVISION (Similarity: 100% with social-evidence-research)
 > Categories: Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, Reverse Engineering & Inspection
 
 # Social Evidence Research

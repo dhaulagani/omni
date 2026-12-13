@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: finetuning-method-selection
 > Ingested from: https://github.com/wshobson/agents
-> Timestamp: 2026-12-08 09:05:13
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 6% with handoff)
+> Timestamp: 2026-12-13 09:03:09
+> Classification: EXACT_REVISION (Similarity: 100% with finetuning-method-selection)
 > Categories: Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence
 
 # Fine-Tuning Method Selection

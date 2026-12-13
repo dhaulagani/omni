@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: python-project-structure
 > Ingested from: https://github.com/wshobson/agents
-> Timestamp: 2026-12-08 09:05:14
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 8% with data-quality-frameworks)
+> Timestamp: 2026-12-13 09:03:09
+> Classification: EXACT_REVISION (Similarity: 100% with python-project-structure)
 > Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity
 
 # Python Project Structure & Module Architecture

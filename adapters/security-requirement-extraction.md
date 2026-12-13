@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: security-requirement-extraction
 > Ingested from: https://github.com/wshobson/agents
-> Timestamp: 2026-12-08 09:05:14
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 11% with attack-tree-construction)
+> Timestamp: 2026-12-13 09:03:10
+> Classification: EXACT_REVISION (Similarity: 100% with security-requirement-extraction)
 > Categories: Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design
 
 # Security Requirement Extraction

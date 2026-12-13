@@ -1,8 +1,8 @@
 # OMNI Capability Adapter: systematic-debugging
-> Origin: plugin:superpowers (~\.gemini\config\plugins\superpowers\skills\systematic-debugging\SKILL.md)
-> Ingested: 2026-11-10 09:34:14
-> Classification: DISTINCT_CAPABILITY (Related: receiving-code-review, Sim: 8%)
-> Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence, Reverse Engineering & Inspection, Workflow & Planning, Web Intelligence & Media
+> Ingested from: https://github.com/obra/superpowers
+> Timestamp: 2026-12-12 09:05:44
+> Classification: EXACT_REVISION (Similarity: 100% with systematic-debugging)
+> Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence
 
 # Systematic Debugging
 
@@ -229,7 +229,7 @@ If you catch yourself thinking:
 
 **ALL of these mean: STOP. Return to Phase 1.**
 
-**If 3+ fixes failed:** Question the architecture (see Phase 4.5)
+**If 3+ fixes failed:** Question the architecture (see Phase 4, step 5)
 
 ## your human partner's Signals You're Doing It Wrong
 

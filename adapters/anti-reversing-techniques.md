@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: anti-reversing-techniques
 > Ingested from: https://github.com/wshobson/agents
-> Timestamp: 2026-12-08 09:05:14
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 6% with nanobanana-ppt)
+> Timestamp: 2026-12-13 09:03:09
+> Classification: EXACT_REVISION (Similarity: 100% with anti-reversing-techniques)
 > Categories: Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, Reverse Engineering & Inspection
 
 > **AUTHORIZED USE ONLY**: This skill contains dual-use security techniques. Before proceeding with any bypass or analysis:

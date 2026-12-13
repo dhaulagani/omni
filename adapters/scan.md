@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: scan
 > Ingested from: https://github.com/wshobson/agents
-> Timestamp: 2026-12-08 09:05:15
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 8% with writing-for-agents)
+> Timestamp: 2026-12-13 09:03:10
+> Classification: EXACT_REVISION (Similarity: 100% with scan)
 > Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence
 
 # Codebase Scanner

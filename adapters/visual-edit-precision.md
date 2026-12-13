@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: visual-edit-precision
 > Ingested from: https://github.com/wshobson/agents
-> Timestamp: 2026-12-08 09:05:15
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 7% with agent-browser)
+> Timestamp: 2026-12-13 09:03:10
+> Classification: EXACT_REVISION (Similarity: 100% with visual-edit-precision)
 > Categories: Code Minimization & Pragmatism, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence
 
 # Visual Edit Precision

@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: discernment-nudge
 > Ingested from: https://github.com/anthropics/skills
-> Timestamp: 2026-12-08 09:00:55
+> Timestamp: 2026-12-13 09:00:12
 > Classification: EXACT_REVISION (Similarity: 100% with discernment-nudge)
 > Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity
 

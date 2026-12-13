@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: deep-think-maximum-cognitive-effort-protocol-mq8kvw92
 > Ingested from: https://github.com/nexu-io/open-design
-> Timestamp: 2026-12-06 09:32:00
+> Timestamp: 2026-12-12 09:05:14
 > Classification: EXACT_REVISION (Similarity: 100% with deep-think-maximum-cognitive-effort-protocol-mq8kvw92)
 > Categories: Code Minimization & Pragmatism, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence
 

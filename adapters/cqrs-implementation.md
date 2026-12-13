@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: cqrs-implementation
 > Ingested from: https://github.com/wshobson/agents
-> Timestamp: 2026-12-08 09:05:10
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 8% with fastapi-templates)
+> Timestamp: 2026-12-13 09:03:07
+> Classification: EXACT_REVISION (Similarity: 100% with cqrs-implementation)
 > Categories: Code Minimization & Pragmatism, Frontend & Human Design
 
 # CQRS Implementation

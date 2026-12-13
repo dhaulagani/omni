@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: angular-migration
 > Ingested from: https://github.com/wshobson/agents
-> Timestamp: 2026-12-08 09:05:12
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 5% with refactoring-decision-matrix)
+> Timestamp: 2026-12-13 09:03:08
+> Classification: EXACT_REVISION (Similarity: 100% with angular-migration)
 > Categories: Testing & Quality Assurance, Memory & Knowledge Continuity, AST & Code Intelligence
 
 # Angular Migration

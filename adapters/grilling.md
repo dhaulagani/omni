@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: grilling
 > Ingested from: https://github.com/mattpocock/skills
-> Timestamp: 2026-12-08 09:03:19
+> Timestamp: 2026-12-13 09:01:43
 > Classification: EXACT_REVISION (Similarity: 100% with grilling)
 > Categories: Frontend & Human Design
 
@@ -28,4 +28,4 @@ Each round the user answers reshapes the tree: settled decisions push the fronti
 
 Finding _facts_ is your job, never the user's. When a frontier question needs a fact from the environment (filesystem, tools, etc.), dispatch a sub-agent with a fresh context window to find it; don't ask the user for anything you could look up yourself. The _decisions_ are the user's: put each to them and wait.
 
-The session is done when the frontier is empty: every branch of the design tree visited, nothing left silently assumed. Do not act on it until the user confirms you have reached a shared understanding.
+The session is done when the frontier is empty: every branch of the design tree visited, every fact looked up, nothing left silently assumed. Do not act on it until the user confirms you have reached a shared understanding.

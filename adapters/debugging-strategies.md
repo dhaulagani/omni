@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: debugging-strategies
 > Ingested from: https://github.com/wshobson/agents
-> Timestamp: 2026-12-08 09:05:11
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 5% with debugging-and-error-recovery)
+> Timestamp: 2026-12-13 09:03:08
+> Classification: EXACT_REVISION (Similarity: 100% with debugging-strategies)
 > Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence, Reverse Engineering & Inspection
 
 # Debugging Strategies

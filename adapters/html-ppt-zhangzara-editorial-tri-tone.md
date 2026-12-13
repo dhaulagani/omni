@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: html-ppt-zhangzara-editorial-tri-tone
 > Ingested from: https://github.com/nexu-io/open-design
-> Timestamp: 2026-12-06 09:32:01
+> Timestamp: 2026-12-12 09:05:17
 > Classification: EXACT_REVISION (Similarity: 100% with html-ppt-zhangzara-editorial-tri-tone)
 > Categories: Code Minimization & Pragmatism, Frontend & Human Design, AST & Code Intelligence
 

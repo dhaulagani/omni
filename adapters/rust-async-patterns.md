@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: rust-async-patterns
 > Ingested from: https://github.com/wshobson/agents
-> Timestamp: 2026-12-08 09:05:15
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 12% with go-concurrency-patterns)
+> Timestamp: 2026-12-13 09:03:10
+> Classification: EXACT_REVISION (Similarity: 100% with rust-async-patterns)
 > Categories: Code Minimization & Pragmatism, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity
 
 # Rust Async Patterns

@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: impeccable-design-polish
 > Ingested from: https://github.com/nexu-io/open-design
-> Timestamp: 2026-12-06 09:32:04
+> Timestamp: 2026-12-12 09:05:21
 > Classification: EXACT_REVISION (Similarity: 100% with impeccable-design-polish)
 > Categories: Frontend & Human Design, AST & Code Intelligence, Reverse Engineering & Inspection
 

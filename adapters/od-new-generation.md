@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: od-new-generation
 > Ingested from: https://github.com/nexu-io/open-design
-> Timestamp: 2026-12-06 09:32:02
+> Timestamp: 2026-12-12 09:05:19
 > Classification: EXACT_REVISION (Similarity: 100% with od-new-generation)
 > Categories: General Engineering
 

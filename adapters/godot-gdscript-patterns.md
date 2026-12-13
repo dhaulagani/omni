@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: godot-gdscript-patterns
 > Ingested from: https://github.com/wshobson/agents
-> Timestamp: 2026-12-08 09:05:12
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 11% with cqrs-implementation)
+> Timestamp: 2026-12-13 09:03:08
+> Classification: EXACT_REVISION (Similarity: 100% with godot-gdscript-patterns)
 > Categories: Frontend & Human Design, Reverse Engineering & Inspection
 
 # Godot GDScript Patterns

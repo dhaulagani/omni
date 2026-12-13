@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: protocol-reverse-engineering
 > Ingested from: https://github.com/wshobson/agents
-> Timestamp: 2026-12-08 09:05:14
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 5% with handling-credentials-safely)
+> Timestamp: 2026-12-13 09:03:10
+> Classification: EXACT_REVISION (Similarity: 100% with protocol-reverse-engineering)
 > Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence, Reverse Engineering & Inspection
 
 # Protocol Reverse Engineering

@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: a11y-debugging
 > Ingested from: https://github.com/ChromeDevTools/chrome-devtools-mcp
-> Timestamp: 2026-12-08 09:01:03
+> Timestamp: 2026-12-12 09:00:28
 > Classification: EXACT_REVISION (Similarity: 100% with a11y-debugging)
 > Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence, Reverse Engineering & Inspection
 

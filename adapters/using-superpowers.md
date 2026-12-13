@@ -1,8 +1,8 @@
 # OMNI Capability Adapter: using-superpowers
-> Origin: plugin:superpowers (~\.gemini\config\plugins\superpowers\skills\using-superpowers\SKILL.md)
-> Ingested: 2026-11-10 09:34:14
-> Classification: DISTINCT_CAPABILITY (Related: brainstorming, Sim: 6%)
-> Categories: Debugging & Root Cause, Frontend & Human Design, AST & Code Intelligence, Reverse Engineering & Inspection, Workflow & Planning
+> Ingested from: https://github.com/obra/superpowers
+> Timestamp: 2026-12-12 09:05:44
+> Classification: EXACT_REVISION (Similarity: 100% with using-superpowers)
+> Categories: Debugging & Root Cause, Frontend & Human Design, AST & Code Intelligence
 
 <SUBAGENT-STOP>
 If you were dispatched as a subagent to execute a specific task, ignore this skill.
@@ -54,12 +54,12 @@ These thoughts mean STOP—you're rationalizing:
 
 If your harness appears here, read its reference file for special instructions:
 
-- Claude Code: `references/claude-code-tools.md`
-- Codex: `references/codex-tools.md`
-- Pi: `references/pi-tools.md`
-- Antigravity: `references/antigravity-tools.md`
-- Hermes Agent: `references/hermes-tools.md`
-- Muse: `references/muse-tools.md`
+- Claude Code: `../references/using-superpowers/claude-code-tools.md`
+- Codex: `../references/using-superpowers/codex-tools.md`
+- Pi: `../references/using-superpowers/pi-tools.md`
+- Antigravity: `../references/using-superpowers/antigravity-tools.md`
+- Hermes Agent: `../references/using-superpowers/hermes-tools.md`
+- Muse: `../references/using-superpowers/muse-tools.md`
 
 ## User Instructions
 

@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: solidity-security
 > Ingested from: https://github.com/wshobson/agents
-> Timestamp: 2026-12-08 09:05:10
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 7% with workflow-orchestration-patterns)
+> Timestamp: 2026-12-13 09:03:08
+> Classification: EXACT_REVISION (Similarity: 100% with solidity-security)
 > Categories: Testing & Quality Assurance, Frontend & Human Design, AST & Code Intelligence
 
 # Solidity Security

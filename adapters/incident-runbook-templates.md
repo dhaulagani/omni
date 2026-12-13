@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: incident-runbook-templates
 > Ingested from: https://github.com/wshobson/agents
-> Timestamp: 2026-12-08 09:05:12
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 10% with track-management)
+> Timestamp: 2026-12-13 09:03:08
+> Classification: EXACT_REVISION (Similarity: 100% with incident-runbook-templates)
 > Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, AST & Code Intelligence
 
 # Incident Runbook Templates
@@ -46,6 +46,8 @@ Production-ready templates for incident response runbooks covering detection, tr
 
 Detailed pattern documentation lives in `../references/incident-runbook-templates/details.md`. Read that file when the navigation tier above is insufficient.
 
+Worked cases for confirmed and unconfirmed causes, with expected notices, are in `../references/incident-runbook-templates/acceptance-examples.md`.
+
 ## Best Practices
 
 ### Do's
@@ -54,6 +56,7 @@ Detailed pattern documentation lives in `../references/incident-runbook-template
 - **Include rollback steps** - Always have an escape hatch
 - **Document assumptions** - What must be true for steps to work
 - **Link to dashboards** - Quick access during stress
+- **Only state a confirmed root cause** - In status updates and resolution notices, name a cause only when it was reproduced or a single change isolated it. Otherwise write "Root Cause: not yet confirmed" and list the open theories and say what will confirm each. Keep recovery actions in their own list, separate from the cause. Don't name a cause or credit an action because a rollback or failover coincided with recovery.
 
 ### Don'ts
 - **Don't assume knowledge** - Write for 3 AM brain

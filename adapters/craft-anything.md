@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: craft-anything
 > Ingested from: https://github.com/storytold/craft-anything
-> Timestamp: 2026-12-08 09:04:55
+> Timestamp: 2026-12-13 09:03:00
 > Classification: EXACT_REVISION (Similarity: 100% with craft-anything)
 > Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence, Reverse Engineering & Inspection
 

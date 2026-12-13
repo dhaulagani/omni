@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: python-performance-optimization
 > Ingested from: https://github.com/wshobson/agents
-> Timestamp: 2026-12-08 09:05:14
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 12% with unity-ecs-patterns)
+> Timestamp: 2026-12-13 09:03:09
+> Classification: EXACT_REVISION (Similarity: 100% with python-performance-optimization)
 > Categories: Frontend & Human Design, Memory & Knowledge Continuity
 
 # Python Performance Optimization

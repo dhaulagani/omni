@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: webgl-holographic-foil
 > Ingested from: https://github.com/nexu-io/open-design
-> Timestamp: 2026-12-06 09:32:02
+> Timestamp: 2026-12-12 09:05:18
 > Classification: EXACT_REVISION (Similarity: 100% with webgl-holographic-foil)
 > Categories: Frontend & Human Design, Memory & Knowledge Continuity
 

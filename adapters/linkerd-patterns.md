@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: linkerd-patterns
 > Ingested from: https://github.com/wshobson/agents
-> Timestamp: 2026-12-08 09:05:11
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 10% with istio-traffic-management)
+> Timestamp: 2026-12-13 09:03:08
+> Classification: EXACT_REVISION (Similarity: 100% with linkerd-patterns)
 > Categories: Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity
 
 # Linkerd Patterns

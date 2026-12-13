@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: architecture-decision-records
 > Ingested from: https://github.com/wshobson/agents
-> Timestamp: 2026-12-08 09:05:11
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 10% with documentation-and-adrs)
+> Timestamp: 2026-12-13 09:03:08
+> Classification: EXACT_REVISION (Similarity: 100% with architecture-decision-records)
 > Categories: Code Minimization & Pragmatism, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence
 
 # Architecture Decision Records

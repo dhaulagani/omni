@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: billing-automation
 > Ingested from: https://github.com/wshobson/agents
-> Timestamp: 2026-12-08 09:05:13
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 9% with microservices-patterns)
+> Timestamp: 2026-12-13 09:03:09
+> Classification: EXACT_REVISION (Similarity: 100% with billing-automation)
 > Categories: Frontend & Human Design, AST & Code Intelligence
 
 # Billing Automation

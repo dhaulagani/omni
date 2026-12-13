@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: checkpoint-promotion
 > Ingested from: https://github.com/wshobson/agents
-> Timestamp: 2026-12-08 09:05:13
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 5% with investigate-first)
+> Timestamp: 2026-12-13 09:03:09
+> Classification: EXACT_REVISION (Similarity: 100% with checkpoint-promotion)
 > Categories: Code Minimization & Pragmatism, Debugging & Root Cause, Frontend & Human Design, AST & Code Intelligence, Reverse Engineering & Inspection
 
 # Checkpoint Promotion

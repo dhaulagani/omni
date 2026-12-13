@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: video-template-frame-data-chart-nyt
 > Ingested from: https://github.com/nexu-io/open-design
-> Timestamp: 2026-12-06 09:32:03
+> Timestamp: 2026-12-12 09:05:19
 > Classification: EXACT_REVISION (Similarity: 100% with video-template-frame-data-chart-nyt)
 > Categories: Frontend & Human Design
 

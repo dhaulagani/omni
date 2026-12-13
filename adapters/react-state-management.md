@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: react-state-management
 > Ingested from: https://github.com/wshobson/agents
-> Timestamp: 2026-12-08 09:05:12
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 11% with nextjs-app-router-patterns)
+> Timestamp: 2026-12-13 09:03:08
+> Classification: EXACT_REVISION (Similarity: 100% with react-state-management)
 > Categories: Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design
 
 # React State Management

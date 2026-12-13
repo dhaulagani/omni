@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: recsys-pipeline-architect
 > Ingested from: https://github.com/wshobson/agents
-> Timestamp: 2026-12-08 09:05:13
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 6% with context-window-hygiene)
+> Timestamp: 2026-12-13 09:03:09
+> Classification: EXACT_REVISION (Similarity: 100% with recsys-pipeline-architect)
 > Categories: Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence, Reverse Engineering & Inspection
 
 # Recsys Pipeline Architect

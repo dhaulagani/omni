@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: ponytail-debt
 > Ingested from: https://github.com/DietrichGebert/ponytail
-> Timestamp: 2026-11-23 09:00:33
+> Timestamp: 2026-12-13 09:00:23
 > Classification: EXACT_REVISION (Similarity: 100% with ponytail-debt)
 > Categories: Code Minimization & Pragmatism, Debugging & Root Cause, Frontend & Human Design
 

@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: python-type-safety
 > Ingested from: https://github.com/wshobson/agents
-> Timestamp: 2026-12-08 09:05:14
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 11% with python-configuration)
+> Timestamp: 2026-12-13 09:03:09
+> Classification: EXACT_REVISION (Similarity: 100% with python-type-safety)
 > Categories: Code Minimization & Pragmatism, Debugging & Root Cause, Frontend & Human Design
 
 # Python Type Safety

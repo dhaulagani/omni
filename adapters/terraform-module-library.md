@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: terraform-module-library
 > Ingested from: https://github.com/wshobson/agents
-> Timestamp: 2026-12-08 09:05:11
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 11% with multi-cloud-architecture)
+> Timestamp: 2026-12-13 09:03:08
+> Classification: EXACT_REVISION (Similarity: 100% with terraform-module-library)
 > Categories: Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, AST & Code Intelligence
 
 # Terraform Module Library

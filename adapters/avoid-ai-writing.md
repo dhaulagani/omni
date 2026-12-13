@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: avoid-ai-writing
 > Ingested from: https://github.com/wshobson/agents
-> Timestamp: 2026-12-08 09:05:10
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 5% with safe-anything)
+> Timestamp: 2026-12-13 09:03:07
+> Classification: EXACT_REVISION (Similarity: 100% with avoid-ai-writing)
 > Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence
 
 # Avoid AI Writing

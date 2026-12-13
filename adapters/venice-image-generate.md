@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: venice-image-generate
 > Ingested from: https://github.com/nexu-io/open-design
-> Timestamp: 2026-12-06 09:32:05
+> Timestamp: 2026-12-12 09:05:22
 > Classification: EXACT_REVISION (Similarity: 100% with venice-image-generate)
 > Categories: Frontend & Human Design, Memory & Knowledge Continuity, Reverse Engineering & Inspection
 

@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: social-publishing
 > Ingested from: https://github.com/wshobson/agents
-> Timestamp: 2026-12-08 09:05:15
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 7% with pixelbin-media)
+> Timestamp: 2026-12-13 09:03:10
+> Classification: EXACT_REVISION (Similarity: 100% with social-publishing)
 > Categories: Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence
 
 # Social Publishing

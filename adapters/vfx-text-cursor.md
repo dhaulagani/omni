@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: vfx-text-cursor
 > Ingested from: https://github.com/nexu-io/open-design
-> Timestamp: 2026-12-06 09:32:05
+> Timestamp: 2026-12-12 09:05:23
 > Classification: EXACT_REVISION (Similarity: 100% with vfx-text-cursor)
 > Categories: General Engineering
 

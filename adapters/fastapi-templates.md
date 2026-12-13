@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: fastapi-templates
 > Ingested from: https://github.com/wshobson/agents
-> Timestamp: 2026-12-08 09:05:10
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 7% with review-walkthroughs)
+> Timestamp: 2026-12-13 09:03:07
+> Classification: EXACT_REVISION (Similarity: 100% with fastapi-templates)
 > Categories: Testing & Quality Assurance, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence
 
 # FastAPI Project Templates

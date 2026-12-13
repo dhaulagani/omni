@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: html-ppt-weekly-report
 > Ingested from: https://github.com/nexu-io/open-design
-> Timestamp: 2026-12-06 09:32:01
+> Timestamp: 2026-12-12 09:05:17
 > Classification: EXACT_REVISION (Similarity: 100% with html-ppt-weekly-report)
 > Categories: Code Minimization & Pragmatism, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence
 

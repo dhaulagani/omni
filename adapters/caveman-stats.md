@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: caveman-stats
 > Ingested from: https://github.com/juliusbrussee/caveman
-> Timestamp: 2026-12-06 09:29:25
+> Timestamp: 2026-12-09 09:02:10
 > Classification: EXACT_REVISION (Similarity: 100% with caveman-stats)
 > Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Frontend & Human Design, Memory & Knowledge Continuity
 

@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: git-guardrails-claude-code
 > Ingested from: https://github.com/mattpocock/skills
-> Timestamp: 2026-12-08 09:03:19
+> Timestamp: 2026-12-13 09:01:43
 > Classification: EXACT_REVISION (Similarity: 100% with git-guardrails-claude-code)
 > Categories: Testing & Quality Assurance, Frontend & Human Design
 

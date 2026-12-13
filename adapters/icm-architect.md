@@ -1,9 +1,8 @@
 # OMNI Capability Adapter: icm-architect
 > Ingested from: https://github.com/RinDig/icm-architect
-> License: MIT | Author: Jake Van Clief (RinDig)
-> Timestamp: 2026-12-09 02:28:56
-> Classification: BRAND_NEW_CAPABILITY
-> Categories: AST & Code Intelligence, Memory & Knowledge Continuity, Code Minimization & Pragmatism
+> Timestamp: 2026-12-09 09:05:18
+> Classification: EXACT_REVISION (Similarity: 100% with icm-architect)
+> Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence
 
 # ICM Architect
 

@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: aster-atelier
 > Ingested from: https://github.com/nexu-io/open-design
-> Timestamp: 2026-12-06 09:31:58
+> Timestamp: 2026-12-12 09:05:12
 > Classification: EXACT_REVISION (Similarity: 100% with aster-atelier)
 > Categories: Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence
 

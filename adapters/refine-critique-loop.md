@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: refine-critique-loop
 > Ingested from: https://github.com/nexu-io/open-design
-> Timestamp: 2026-12-06 09:32:01
+> Timestamp: 2026-12-12 09:05:15
 > Classification: EXACT_REVISION (Similarity: 100% with refine-critique-loop)
 > Categories: Code Minimization & Pragmatism
 

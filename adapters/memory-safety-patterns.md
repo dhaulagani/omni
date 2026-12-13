@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: memory-safety-patterns
 > Ingested from: https://github.com/wshobson/agents
-> Timestamp: 2026-12-08 09:05:15
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 12% with go-concurrency-patterns)
+> Timestamp: 2026-12-13 09:03:10
+> Classification: EXACT_REVISION (Similarity: 100% with memory-safety-patterns)
 > Categories: Debugging & Root Cause, Memory & Knowledge Continuity, AST & Code Intelligence
 
 # Memory Safety Patterns

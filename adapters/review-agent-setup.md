@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: review-agent-setup
 > Ingested from: https://github.com/wshobson/agents
-> Timestamp: 2026-12-08 09:05:14
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 12% with protect-mcp-setup)
+> Timestamp: 2026-12-13 09:03:10
+> Classification: EXACT_REVISION (Similarity: 100% with review-agent-setup)
 > Categories: Testing & Quality Assurance, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence, Reverse Engineering & Inspection
 
 # review-agent-governance — Setup
@@ -53,12 +53,12 @@ echo "/review-receipts/" >> .gitignore
 echo "/review-governance.key" >> .gitignore
 echo "/.review-approved" >> .gitignore
 if [ ! -e ./review-governance.key ]; then
-  d=$(mktemp -d) && npx protect-mcp@0.32.4 init --dir "$d" && mv "$d/keys/gateway.json" ./review-governance.key
+  d=$(mktemp -d) && npx protect-mcp@0.32.5 init --dir "$d" && mv "$d/keys/gateway.json" ./review-governance.key
 fi
 chmod 600 ./review-governance.key
 ```
 
-protect-mcp 0.32.4 `sign` does not create the key, so the last command creates
+protect-mcp 0.32.5 `sign` does not create the key, so the last command creates
 it, and it never replaces an existing key. Without a key, the receipts are
 unsigned. To rotate the key, archive `./review-governance.key` and
 `./review-receipts/receipts.jsonl` first, then run the command again. Give auditors the `publicKey`

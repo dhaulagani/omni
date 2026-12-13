@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: k8s-security-policies
 > Ingested from: https://github.com/wshobson/agents
-> Timestamp: 2026-12-08 09:05:12
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 9% with gitops-workflow)
+> Timestamp: 2026-12-13 09:03:09
+> Classification: EXACT_REVISION (Similarity: 100% with k8s-security-policies)
 > Categories: Code Minimization & Pragmatism, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence
 
 # Kubernetes Security Policies

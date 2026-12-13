@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: mcp-builder
 > Ingested from: https://github.com/anthropics/skills
-> Timestamp: 2026-12-08 09:00:55
+> Timestamp: 2026-12-13 09:00:13
 > Classification: EXACT_REVISION (Similarity: 100% with mcp-builder)
 > Categories: Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, AST & Code Intelligence, Reverse Engineering & Inspection
 

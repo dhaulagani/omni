@@ -1,8 +1,8 @@
 # OMNI Capability Adapter: verification-before-completion
-> Origin: plugin:superpowers (~\.gemini\config\plugins\superpowers\skills\verification-before-completion\SKILL.md)
-> Ingested: 2026-11-10 09:34:14
-> Classification: DISTINCT_CAPABILITY (Related: antislop-layoutmobile, Sim: 8%)
-> Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, Reverse Engineering & Inspection, Workflow & Planning
+> Ingested from: https://github.com/obra/superpowers
+> Timestamp: 2026-12-12 09:05:44
+> Classification: EXACT_REVISION (Similarity: 100% with verification-before-completion)
+> Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity
 
 # Verification Before Completion
 

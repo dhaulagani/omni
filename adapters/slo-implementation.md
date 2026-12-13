@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: slo-implementation
 > Ingested from: https://github.com/wshobson/agents
-> Timestamp: 2026-12-08 09:05:13
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 4% with hybrid-cloud-networking)
+> Timestamp: 2026-12-13 09:03:09
+> Classification: EXACT_REVISION (Similarity: 100% with slo-implementation)
 > Categories: Debugging & Root Cause, Frontend & Human Design, AST & Code Intelligence
 
 # SLO Implementation
@@ -83,26 +83,9 @@ sum(storage_writes_total)
 - Cost of reliability
 - Competitor benchmarks
 
-**Example SLOs:**
+Keep measured values, proposed targets, and approved targets apart. A target is approved only when the notes or a review agreed that number; silence is not approval. Otherwise record current SLI values, mark any target as proposed, and mark error budgets, burn-rate alerts, and paging as pending. Never adopt the example figures in `../references/slo-implementation/details.md` (99.9% availability, 99% of requests under 500ms) or a number inferred from current performance as the SLO. See `../references/slo-implementation/acceptance-examples.md` for worked cases.
 
-```yaml
-slos:
-  - name: api_availability
-    target: 99.9
-    window: 28d
-    sli: |
-      sum(rate(http_requests_total{status!~"5.."}[28d]))
-      /
-      sum(rate(http_requests_total[28d]))
-
-  - name: api_latency_p95
-    target: 99
-    window: 28d
-    sli: |
-      sum(rate(http_request_duration_seconds_bucket{le="0.5"}[28d]))
-      /
-      sum(rate(http_request_duration_seconds_count[28d]))
-```
+Example SLO definitions (illustration only) are in `../references/slo-implementation/details.md`.
 
 ## Error Budget Calculation
 
@@ -172,13 +155,37 @@ groups:
         expr: |
           (sli:http_availability:ratio - 0.999) / (1 - 0.999) * 100
 
-      # Error budget burn rate
+      # Error budget burn rates for each alert window
       - record: slo:http_availability:burn_rate_5m
         expr: |
           (1 - (
-            sum(rate(http_requests_total{status!~"5.."}[5m]))
+            (sum(rate(http_requests_total{status!~"5.."}[5m])) or vector(0))
             /
             sum(rate(http_requests_total[5m]))
+          )) / (1 - 0.999)
+
+      - record: slo:http_availability:burn_rate_30m
+        expr: |
+          (1 - (
+            (sum(rate(http_requests_total{status!~"5.."}[30m])) or vector(0))
+            /
+            sum(rate(http_requests_total[30m]))
+          )) / (1 - 0.999)
+
+      - record: slo:http_availability:burn_rate_1h
+        expr: |
+          (1 - (
+            (sum(rate(http_requests_total{status!~"5.."}[1h])) or vector(0))
+            /
+            sum(rate(http_requests_total[1h]))
+          )) / (1 - 0.999)
+
+      - record: slo:http_availability:burn_rate_6h
+        expr: |
+          (1 - (
+            (sum(rate(http_requests_total{status!~"5.."}[6h])) or vector(0))
+            /
+            sum(rate(http_requests_total[6h]))
           )) / (1 - 0.999)
 ```
 

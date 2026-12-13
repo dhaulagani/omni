@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: pptx-slide-specification
 > Ingested from: https://github.com/wshobson/agents
-> Timestamp: 2026-12-08 09:05:13
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 7% with pptx-quality-gates)
+> Timestamp: 2026-12-13 09:03:09
+> Classification: EXACT_REVISION (Similarity: 100% with pptx-slide-specification)
 > Categories: Code Minimization & Pragmatism, Frontend & Human Design
 
 # PPTX Slide Specification

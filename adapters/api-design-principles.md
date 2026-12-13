@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: api-design-principles
 > Ingested from: https://github.com/wshobson/agents
-> Timestamp: 2026-12-08 09:05:10
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 7% with team-communication-protocols)
+> Timestamp: 2026-12-13 09:03:07
+> Classification: EXACT_REVISION (Similarity: 100% with api-design-principles)
 > Categories: Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, AST & Code Intelligence
 
 # API Design Principles

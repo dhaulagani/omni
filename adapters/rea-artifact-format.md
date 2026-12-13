@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: rea-artifact-format
 > Ingested from: https://github.com/morluto/rea
-> Timestamp: 2026-12-08 09:04:21
+> Timestamp: 2026-12-13 09:02:29
 > Classification: EXACT_REVISION (Similarity: 100% with rea-artifact-format)
 > Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Frontend & Human Design
 

@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: bats-testing-patterns
 > Ingested from: https://github.com/wshobson/agents
-> Timestamp: 2026-12-08 09:05:15
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 11% with e2e-testing-patterns)
+> Timestamp: 2026-12-13 09:03:10
+> Classification: EXACT_REVISION (Similarity: 100% with bats-testing-patterns)
 > Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, AST & Code Intelligence
 
 # Bats Testing Patterns

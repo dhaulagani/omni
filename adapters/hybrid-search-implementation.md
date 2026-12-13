@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: hybrid-search-implementation
 > Ingested from: https://github.com/wshobson/agents
-> Timestamp: 2026-12-08 09:05:13
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 11% with projection-patterns)
+> Timestamp: 2026-12-13 09:03:09
+> Classification: EXACT_REVISION (Similarity: 100% with hybrid-search-implementation)
 > Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity
 
 # Hybrid Search Implementation
@@ -45,6 +45,7 @@ Full template library and detailed worked examples live in `../references/hybrid
 
 - **Tune weights empirically** - Test on your data
 - **Use RRF for simplicity** - Works well without tuning
+- **Fuse at a consistent ID level** - Use chunk IDs to rank chunks, or document IDs to rank whole documents.
 - **Add reranking** - Significant quality improvement
 - **Log both scores** - Helps with debugging
 - **A/B test** - Measure real user impact

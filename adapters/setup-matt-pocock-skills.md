@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: setup-matt-pocock-skills
 > Ingested from: https://github.com/mattpocock/skills
-> Timestamp: 2026-12-08 09:03:18
+> Timestamp: 2026-12-13 09:01:43
 > Classification: EXACT_REVISION (Similarity: 100% with setup-matt-pocock-skills)
 > Categories: Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence
 

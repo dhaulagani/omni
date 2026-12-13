@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: doc-coauthoring
 > Ingested from: https://github.com/anthropics/skills
-> Timestamp: 2026-12-08 09:00:55
+> Timestamp: 2026-12-13 09:00:12
 > Classification: EXACT_REVISION (Similarity: 100% with doc-coauthoring)
 > Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Frontend & Human Design, AST & Code Intelligence
 

@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: platform-design
 > Ingested from: https://github.com/nexu-io/open-design
-> Timestamp: 2026-12-06 09:32:04
+> Timestamp: 2026-12-12 09:05:21
 > Classification: EXACT_REVISION (Similarity: 100% with platform-design)
 > Categories: Frontend & Human Design, Memory & Knowledge Continuity, Reverse Engineering & Inspection
 

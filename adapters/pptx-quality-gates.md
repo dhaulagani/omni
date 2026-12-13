@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: pptx-quality-gates
 > Ingested from: https://github.com/wshobson/agents
-> Timestamp: 2026-12-08 09:05:13
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 8% with nanobanana-ppt)
+> Timestamp: 2026-12-13 09:03:09
+> Classification: EXACT_REVISION (Similarity: 100% with pptx-quality-gates)
 > Categories: Debugging & Root Cause, Frontend & Human Design, AST & Code Intelligence, Reverse Engineering & Inspection
 
 # PPTX Quality Gates

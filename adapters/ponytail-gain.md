@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: ponytail-gain
 > Ingested from: https://github.com/DietrichGebert/ponytail
-> Timestamp: 2026-11-23 09:00:33
+> Timestamp: 2026-12-13 09:00:23
 > Classification: EXACT_REVISION (Similarity: 100% with ponytail-gain)
 > Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence
 

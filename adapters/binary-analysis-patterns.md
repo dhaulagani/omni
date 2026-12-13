@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: binary-analysis-patterns
 > Ingested from: https://github.com/wshobson/agents
-> Timestamp: 2026-12-08 09:05:14
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 4% with dbt-transformation-patterns)
+> Timestamp: 2026-12-13 09:03:09
+> Classification: EXACT_REVISION (Similarity: 100% with binary-analysis-patterns)
 > Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Debugging & Root Cause, Memory & Knowledge Continuity, Reverse Engineering & Inspection
 
 # Binary Analysis Patterns

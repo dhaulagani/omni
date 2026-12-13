@@ -1,9 +1,8 @@
 # OMNI Capability Adapter: gepa-optimize-anything
 > Ingested from: https://github.com/gepa-ai/gepa
-> License: MIT | Author: gepa-ai
-> Timestamp: 2026-12-09 00:23:40
-> Classification: BRAND_NEW_CAPABILITY
-> Categories: Agent Autonomy & Orchestration, Testing & Quality Assurance, Code Minimization & Pragmatism
+> Timestamp: 2026-12-12 09:01:30
+> Classification: EXACT_REVISION (Similarity: 100% with gepa-optimize-anything)
+> Categories: Code Minimization & Pragmatism, Testing & Quality Assurance, Debugging & Root Cause, Frontend & Human Design, Memory & Knowledge Continuity, AST & Code Intelligence
 
 # `optimize_anything`
 
@@ -39,7 +38,7 @@ This makes it easy to start with one backend and benchmark others on the identic
 There are also **composition/pipeline helpers** that combine backends over the same task:
 `optimize_sequential` (a pipeline — each stage's best seeds the next), `optimize_parallel`,
 `optimize_best_of`, `optimize_vote` (re-score each branch's best for a fair pick), and an adaptive
-scheduler that rotates backends on score plateaus — see `references/api.md`.
+scheduler that rotates backends on score plateaus — see `../references/gepa-optimize-anything/api.md`.
 
 ## What can be a candidate
 A candidate is **any string your evaluator can score**. "Text in → a number out (higher is better),
@@ -72,7 +71,7 @@ The mode is determined by whether you provide `dataset` and `valset`:
 `test_set` is **separate from the modes and reporting-only**: the seed and the final candidate are
 scored on it after optimization for an unbiased number — it never enters the search, selection, or
 budget (for the agentic backends it is sealed at the eval server's HTTP layer, so the agent cannot
-even see it). See `references/api.md` for details and when to use each mode.
+even see it). See `../references/gepa-optimize-anything/api.md` for details and when to use each mode.
 
 ## Install
 ```bash
@@ -99,7 +98,7 @@ npm install -g @anthropic-ai/claude-code   # or: curl -fsSL https://claude.ai/in
    (the gepa backend's reflection LM, or the agentic backends' agent; the `best_of_n` baseline
    ignores feedback). When evals batch better than they stream (e.g. a provider batch API), pass
    `batch_evaluator=` instead — all pending `(candidate, example)` pairs in one call; see
-   `references/api.md`.
+   `../references/gepa-optimize-anything/api.md`.
 3. **Engine (backend)** — `"gepa"` (default), `"autoresearch"`, `"meta_harness"`, the `"best_of_n"`
    baseline, or a constructed `Engine` instance.
 4. **Budget** — `max_evals` (server-side eval-call cap, **default 100**) and/or `max_token_cost`
@@ -204,10 +203,10 @@ print("held-out:", result.metadata.get("test_score"),
 ## Standard workflow
 1. **Pick the mode** (single-task / multi-task / generalization) by which of `dataset`/`valset` you pass.
 2. **Define the score deliberately.** The optimizer optimizes exactly what you measure — gate the
-   score on what you actually care about (see `references/gotchas.md`, reward hacking).
+   score on what you actually care about (see `../references/gepa-optimize-anything/gotchas.md`, reward hacking).
 3. **Write a feedback-rich `evaluate`.** The `info` dict is the proposer's signal — return errors,
    diffs, partial credit, not just a number (`oa.log()` and `capture_stdio` can route diagnostics in
-   automatically). See `references/writing_evaluators.md`.
+   automatically). See `../references/gepa-optimize-anything/writing_evaluators.md`.
 4. **Pick a proposer LLM** — a LiteLLM id (set the provider key) or a custom LM-protocol callable.
    Validate it with a 1-call test before a long run.
 5. **Set a budget** (`max_evals` sized per above, and/or `max_token_cost`) plus `stop_at_score` when
@@ -220,30 +219,30 @@ print("held-out:", result.metadata.get("test_score"),
 ## Critical gotchas (read before a real run)
 These silently degrade *results* — skim before launching:
 - **Reward hacking.** Every backend optimizes exactly what you score; a weak proxy gets gamed (e.g. a
-  "correct"-only score → a do-nothing wrapper). Gate the score on the real goal. → `references/gotchas.md`.
+  "correct"-only score → a do-nothing wrapper). Gate the score on the real goal. → `../references/gepa-optimize-anything/gotchas.md`.
 - **Selection bias.** In generalization mode the best candidate is the max over many scored on
   `valset` — an optimistic estimate. Use enough `valset` examples (and N>1 for stochastic models), and
-  report on a `test_set` for an unbiased number. → `references/gotchas.md`.
+  report on a `test_set` for an unbiased number. → `../references/gepa-optimize-anything/gotchas.md`.
 - **Stochastic models default to N=1 per eval** → noisy selection. Average N samples *inside*
-  `evaluate`. → `references/writing_evaluators.md`.
+  `evaluate`. → `../references/gepa-optimize-anything/writing_evaluators.md`.
 - **Saturated signal → the gepa backend returns the seed unchanged.** If the seed already aces the
   training examples, every proposal looks "not better" and is rejected (many proposals, ~0 accepted).
   Reflection needs examples the seed gets *wrong* to learn from — ensure `dataset` has real
-  failures. → `references/gotchas.md`.
+  failures. → `../references/gepa-optimize-anything/gotchas.md`.
 - **`engine_config` is validated strictly per backend** — an unknown key (including a leftover key
   from a different backend after swapping `engine=`) raises `TypeError` at construction. Swapping
-  `engine=` means swapping the `engine_config` block. → `references/api.md`.
+  `engine=` means swapping the `engine_config` block. → `../references/gepa-optimize-anything/api.md`.
 - **Agentic backends (`autoresearch`, `meta_harness`) shell out to the `claude` CLI** and abort at
   launch with install instructions if it's missing — likewise for `bwrap` (bubblewrap) on Linux,
   which the default `sandbox=True` needs. `sandbox=False` runs the agent unconfined (loud warning).
-  Run `scripts/preflight.py` first; details in `references/api.md`.
+  Run `../scripts/gepa-optimize-anything/preflight.py` first; details in `../references/gepa-optimize-anything/api.md`.
 
 ## Reference files (load as needed)
-- `references/api.md` — `OptimizeAnythingConfig`, the backends and their typed `engine_config`
+- `../references/gepa-optimize-anything/api.md` — `OptimizeAnythingConfig`, the backends and their typed `engine_config`
   options, the three modes, the LM protocol, budget/cost semantics, `GEPAResult` shape, and the
   composition/pipeline helpers.
-- `references/writing_evaluators.md` — the `(score, info)` contract, `oa.log()`/`capture_stdio`,
+- `../references/gepa-optimize-anything/writing_evaluators.md` — the `(score, info)` contract, `oa.log()`/`capture_stdio`,
   LLM-as-judge scoring, multi-objective via `info["scores"]`, N>1 averaging, feedback design.
-- `references/tracking.md` — enabling wandb / mlflow experiment tracking and what gets logged.
-- `references/gotchas.md` — reward hacking, selection bias, the three modes, backend prerequisites.
-- `scripts/preflight.py` — validate creds / proposer LM / `claude` CLI before launching.
+- `../references/gepa-optimize-anything/tracking.md` — enabling wandb / mlflow experiment tracking and what gets logged.
+- `../references/gepa-optimize-anything/gotchas.md` — reward hacking, selection bias, the three modes, backend prerequisites.
+- `../scripts/gepa-optimize-anything/preflight.py` — validate creds / proposer LM / `claude` CLI before launching.

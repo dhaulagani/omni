@@ -1,7 +1,7 @@
 # OMNI Capability Adapter: dataset-curation
 > Ingested from: https://github.com/wshobson/agents
-> Timestamp: 2026-12-08 09:05:13
-> Classification: BRAND_NEW_CAPABILITY (Similarity: 7% with checkpoint-promotion)
+> Timestamp: 2026-12-13 09:03:09
+> Classification: EXACT_REVISION (Similarity: 100% with dataset-curation)
 > Categories: Code Minimization & Pragmatism, Debugging & Root Cause, Frontend & Human Design, AST & Code Intelligence, Reverse Engineering & Inspection
 
 # Dataset Curation

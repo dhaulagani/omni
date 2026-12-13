@@ -1,6 +1,6 @@
 # OMNI Capability Adapter: brand-guidelines
 > Ingested from: https://github.com/anthropics/skills
-> Timestamp: 2026-12-08 09:00:55
+> Timestamp: 2026-12-13 09:00:12
 > Classification: EXACT_REVISION (Similarity: 100% with brand-guidelines)
 > Categories: Code Minimization & Pragmatism, Frontend & Human Design
 
